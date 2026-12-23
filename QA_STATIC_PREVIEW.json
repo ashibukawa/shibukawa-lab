@@ -1,0 +1,24 @@
+{
+  "html_pages": 15,
+  "missing_internal_targets": [],
+  "missing_images": [],
+  "missing_anchor_targets": [],
+  "languages": {
+    "en/contact/index.html": "en",
+    "en/index.html": "en",
+    "en/news/index.html": "en",
+    "en/opportunities/index.html": "en",
+    "en/people/index.html": "en",
+    "en/publications/index.html": "en",
+    "en/research/index.html": "en",
+    "index.html": "redirect",
+    "ja/contact/index.html": "ja",
+    "ja/index.html": "ja",
+    "ja/news/index.html": "ja",
+    "ja/opportunities/index.html": "ja",
+    "ja/people/index.html": "ja",
+    "ja/publications/index.html": "ja",
+    "ja/research/index.html": "ja"
+  },
+  "phone_pattern_hits": []
+}

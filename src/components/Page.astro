@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+import Home from './Home.astro';
+import Inner from './Inner.astro';
+import {navTitles,type Locale,type PageName} from '../data/site';
+interface Props{lang:Locale;page:PageName}
+const {lang,page}=Astro.props;
+---
+<Base lang={lang} page={page} title={page==='home'?undefined:navTitles[lang][page]}>
+  {page==='home'? <Home lang={lang}/>: <Inner lang={lang} page={page as Exclude<PageName,'home'>}/>}
+</Base>

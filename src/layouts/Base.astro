@@ -1,0 +1,72 @@
+---
+import '../styles/global.css';
+import '../styles/refinements.css';
+import { common, navTitles, pages, localUrl, type Locale, type PageName } from '../data/site';
+interface Props {lang:Locale; page:PageName; title?:string; description?:string}
+const {lang,page,title,description} = Astro.props;
+const t=common[lang];
+const base=import.meta.env.BASE_URL;
+const labName=lang==='ja'?'渋川研究室':'Shibukawa Lab';
+const pageTitle=title ? `${title} — ${labName}` : (lang==='ja'?'光波エンジニアリングユニット — 渋川研究室':'Wavefront Engineering Unit — Shibukawa Lab');
+const pageDescription=description || t.mission;
+const altLang=lang==='en'?'ja':'en';
+const canonical=new URL(Astro.url.pathname, Astro.site ?? Astro.url).toString();
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta name="description" content={pageDescription} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="en" href={new URL(localUrl(base,'en',page), Astro.site ?? Astro.url).toString()} />
+    <link rel="alternate" hreflang="ja" href={new URL(localUrl(base,'ja',page), Astro.site ?? Astro.url).toString()} />
+    <title>{pageTitle}</title>
+  </head>
+  <body>
+    <a class="skip" href="#main">{lang==='ja'?'本文へスキップ':'Skip to content'}</a>
+    <header class="site-header">
+      <div class="header-inner container">
+        <a class="brand" href={localUrl(base,lang)} aria-label={lang==='ja'?'渋川研究室トップページ':'Shibukawa Lab home'}>
+          <span class="brand-main">{lang==='ja'?'光波エンジニアリングユニット':'Wavefront Engineering Unit'}</span>
+          <span class="brand-meta">{lang==='ja'?'渋川研究室 ／ 徳島大学':'Shibukawa Lab / Tokushima University'}</span>
+        </a>
+        <nav class="main-nav" aria-label={lang==='ja'?'メインメニュー':'Main navigation'}>
+          {pages.map(item=><a href={localUrl(base,lang,item)} aria-current={page===item?'page':undefined}>{navTitles[lang][item]}</a>)}
+        </nav>
+        <div class="lang-nav" aria-label={t.language}>
+          <a href={localUrl(base,'en',page)} class:list={{active:lang==='en'}} lang="en" aria-current={lang==='en'?'true':undefined}>EN</a><span class="sep">/</span><a href={localUrl(base,'ja',page)} class:list={{active:lang==='ja'}} lang="ja" aria-current={lang==='ja'?'true':undefined}>JP</a>
+        </div>
+        <button class="mobile-toggle" aria-label={lang==='ja'?'メニューを開く':'Open menu'} aria-expanded="false" aria-controls="mobile-navigation" data-menu-button>☰</button>
+      </div>
+      <nav class="mobile-panel" id="mobile-navigation" aria-label={lang==='ja'?'モバイルメニュー':'Mobile menu'} hidden>
+        {pages.map(item=><a href={localUrl(base,lang,item)} aria-current={page===item?'page':undefined}>{navTitles[lang][item]}</a>)}
+      </nav>
+    </header>
+    <main id="main"><slot/></main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div><div class="footer-name">{lang==='ja'?'光波エンジニアリングユニット':'Wavefront Engineering Unit'}</div><p class="footer-lab">{lang==='ja'?'渋川研究室':'Shibukawa Lab'}</p><p class="footer-affiliation">{lang==='ja'?<>フォトニクス健康フロンティア研究院<br/>徳島大学</>:<>Institute of Photonics and Human Health Frontier<br/>Tokushima University</>}</p></div>
+          <nav class="footer-nav" aria-label={lang==='ja'?'フッターメニュー':'Footer navigation'}>
+            {pages.filter(p=>p!=='home').map(item=><a href={localUrl(base,lang,item)}>{navTitles[lang][item]}</a>)}
+          </nav>
+        </div>
+        <div class="footer-bottom"><span>© {new Date().getFullYear()} {lang==='ja'?'渋川研究室 · 徳島大学':'Shibukawa Lab · Tokushima University'}</span><span>{lang==='ja'?'先端光イメージングと光操作を拓く波面エンジニアリング':'Wavefront Engineering for Advanced Optical Imaging and Manipulation'}</span></div>
+      </div>
+    </footer>
+    <script>
+      const button=document.querySelector<HTMLButtonElement>('[data-menu-button]');
+      const panel=document.querySelector<HTMLElement>('#mobile-navigation');
+      button?.addEventListener('click',()=>{
+        const expanded=button.getAttribute('aria-expanded')==='true';
+        button.setAttribute('aria-expanded',String(!expanded));
+        if(panel) {panel.hidden=expanded;panel.style.display=expanded?'none':'block';}
+      });
+    </script>
+  </body>
+</html>

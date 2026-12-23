@@ -1,0 +1,866 @@
+[
+  {
+    "id": "invited-talks------2026-02",
+    "type": "invited",
+    "year": 2026,
+    "title": "Large field-of-view imaging and display: from aberration-tolerant objective lens to arbitrary spatial transformation",
+    "source": "国際会議",
+    "citation": "（招待講演）Atsushi Shibukawa, \"Large field-of-view imaging and display: from aberration-tolerant objective lens to arbitrary spatial transformation,\" OpticsImageCongress 2026, Netherlands (2026).",
+    "doi": null
+  },
+  {
+    "id": "invited-talks------2026-03",
+    "type": "invited",
+    "year": 2026,
+    "title": "Wavefront-Engineered Optical Systems: From Aberration-Tolerant Objective Lenses to Coherent Spatial Remapping",
+    "source": "国際会議",
+    "citation": "（招待講演）Atsushi Shibukawa, \"Wavefront-Engineered Optical Systems: From Aberration-Tolerant Objective Lenses to Coherent Spatial Remapping,\" International Workshop on Holography and Related Technologies 2026 (IWH2026).",
+    "doi": null
+  },
+  {
+    "id": "reviews-and-commentaries-------2025-01",
+    "type": "reviews",
+    "year": 2025,
+    "title": "一次元空間変調手法を用いた超高速パターン照明技術",
+    "source": "解説",
+    "citation": "渋川 敦史，樋口 諒太，グクホ・ソング，三上 秀治，須藤 雄気，ジャング・ムサク，「一次元空間変調手法を用いた超高速パターン照明技術」，光学，54巻6号，p. 215，2025.",
+    "doi": null
+  },
+  {
+    "id": "invited-talks------2025-04",
+    "type": "invited",
+    "year": 2025,
+    "title": "Accelerating complex wavefront shaping with line-scanning holography using digital micromirror devices",
+    "source": "国際会議",
+    "citation": "（招待講演） Mooseok Jang and Atsushi Shibukawa, “Accelerating complex wavefront shaping with line-scanning holography using digital micromirror devices,” Photonics West, San Francisco, USA (2025).",
+    "doi": null
+  },
+  {
+    "id": "invited-talks------2025-05",
+    "type": "invited",
+    "year": 2025,
+    "title": "Optical focusing with high spatial resolution and large field of view",
+    "source": "その他",
+    "citation": "渋川敦史, “Optical focusing with high spatial resolution and large field of view,” 第27回高柳健次郎記念シンポジウム (2025).",
+    "doi": null
+  },
+  {
+    "id": "invited-talks------2025-06",
+    "type": "invited",
+    "year": 2025,
+    "title": "Wavefront shaping-assisted subcellular-resolution focus scanning over centimeter-scale field-of-view",
+    "source": "国際会議",
+    "citation": "（招待講演） Atsushi Shibukawa, “Wavefront shaping-assisted subcellular-resolution focus scanning over centimeter-scale field-of-view,” The 13th Asia Pacific Laser Symposium, Jeju, South Korea (2025).",
+    "doi": null
+  },
+  {
+    "id": "invited-talks------2025-07",
+    "type": "invited",
+    "year": 2025,
+    "title": "Wavefront shaping-assisted two-photon microscopy for recording multi-regional neuronal activity across the mouse cortex",
+    "source": "国内会議",
+    "citation": "（招待講演） Atsushi Shibukawa, “ Wavefront shaping-assisted two-photon microscopy for recording multi-regional neuronal activity across the mouse cortex,” Optics & Photonics Japan, 徳島 (2025).",
+    "doi": null
+  },
+  {
+    "id": "invited-talks------2025-08",
+    "type": "invited",
+    "year": 2025,
+    "title": "コンプレックス波面整形による光散乱との共生",
+    "source": "その他",
+    "citation": "渋川敦史, “コンプレックス波面整形による光散乱との共生,” 徳島大学ポストLEDフォトニクス研究所，医工連携セミナー，(2025).",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2025-02",
+    "type": "conferences",
+    "year": 2025,
+    "title": "Wavefront shaping-assisted multi-regional two-photon microscopy for recording...",
+    "source": "国際会議・一般",
+    "citation": "Hyojeong Shon, Atsushi Shibukawa, Hideharu Mikami \"Wavefront shaping-assisted...",
+    "doi": null
+  },
+  {
+    "id": "journal-2024------01",
+    "type": "journals",
+    "year": 2024,
+    "title": "Large-volume focus control at 10 MHz refresh rate via fast line-scanning amplitude-encoded scattering-assisted holography",
+    "source": "Nature Communications",
+    "citation": "Atsushi Shibukawa, Ryota Higuchi, Gookho Song, Hideharu Mikami, Yuki Sudo, and Mooseok Jang, “Large-volume focus control at 10 MHz refresh rate via fast line-scanning amplitude-encoded scattering-assisted holography,” Nature Communications, Vol. 15, 2926 (2024).",
+    "doi": "https://doi.org/10.1038/s41467-024-47009-w"
+  },
+  {
+    "id": "invited-talks------2024-09",
+    "type": "invited",
+    "year": 2024,
+    "title": "Ultra-wide field-of-view optical focus control with high-speed complex wavefront shaping",
+    "source": "国内会議",
+    "citation": "（招待講演） Atsushi Shibukawa, “Ultra-wide field-of-view optical focus control with high-speed complex wavefront shaping,” The 85th JSAP Autumn Meeting 2024 (JSAP-Optica Joint Symposia), 新潟 (2024).",
+    "doi": null
+  },
+  {
+    "id": "invited-talks------2024-10",
+    "type": "invited",
+    "year": 2024,
+    "title": "Wavefront shaping at 10 MHz refresh rate by exploiting the scan speed of a resonant scanner",
+    "source": "国際会議",
+    "citation": "（招待講演） Atsushi Shibukawa, Yuki Sudo, Hideharu Mikami, Mooseok Jang, “Wavefront shaping at 10 MHz refresh rate by exploiting the scan speed of a resonant scanner,” The Pacific Rim Conference on Lasers and Electro-Optics (CLEO-PR) 2024, Incheon, South Korea (2024).",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2024-03",
+    "type": "conferences",
+    "year": 2024,
+    "title": "Numerical simulations on complex-valued optoelectronic deep neural network",
+    "source": "国際会議・一般",
+    "citation": "Rio Tomioka, Taichi Takatsu, Kaito Inoue, Atsushi Shibukawa, and Masanori Tak...",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2024-02",
+    "type": "conferences",
+    "year": 2024,
+    "title": "ホログラフィック時空間集光によるリアルタイム3次元標的光刺激",
+    "source": "国内会議・一般",
+    "citation": "高橋 瑛介，石島 歩，宍戸 耀，広岡 隆，米山 裕貴，笠置 歩，瀧 雅人，冨菜 雄介，渋川 敦史，三上 秀治，\"ホログラフィック時空間集光によるリアルタイム3次元標的光刺激\"，Optics & Photonics Japan(2024).",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2024-03",
+    "type": "conferences",
+    "year": 2024,
+    "title": "光波面整形を用いた超広視野光集束技術",
+    "source": "国内会議・一般",
+    "citation": "澁川敦史，「光波面整形を用いた超広視野光集束技術」，日本学術会議国際光デー記念シンポジウム （公開シンポジウム「量子技術とレーザー科学の最前線」），日本学術会議講堂，東京，2024年7月25日，ポスター発表 No.68.",
+    "doi": null
+  },
+  {
+    "id": "journal-2023-----01",
+    "type": "journals",
+    "year": 2023,
+    "title": "Detection of Membrane Potential-Dependent Rhodopsin Fluorescence Using Low-Intensity Light Emitting Diode for Long-Term Imaging",
+    "source": "ACS Omega",
+    "citation": "Shiho Kawanishi, Keiichi Kojima, Atsushi Shibukawa, Masayuki Sakamoto and Yuki Sudo, “Detection of Membrane Potential-Dependent Rhodopsin Fluorescence Using Low-Intensity Light Emitting Diode for Long-Term Imaging,” ACS Omega, Vol. 8, pp. 4826-4834 (2023).",
+    "doi": null
+  },
+  {
+    "id": "invited-talks------2023-11",
+    "type": "invited",
+    "year": 2023,
+    "title": "Random-access focus scanning at 10MHz refresh rate by a scattering-assisted lens based on an ultrafast 1D spatial light modulation",
+    "source": "国内会議",
+    "citation": "（招待講演） Atsushi Shibukawa, Yuki Sudo, Hideharu Mikami, Mooseok Jang, “Random-access focus scanning at 10MHz refresh rate by a scattering-assisted lens based on an ultrafast 1D spatial light modulation,” Optics & Photonics Japan, 札幌 (2023).",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2023-04",
+    "type": "conferences",
+    "year": 2023,
+    "title": "Development of ultra-large field-of-view focusing lens by complex wavefront compensation towards mouse brain cortex-wide imaging",
+    "source": "国内会議・一般",
+    "citation": "Atsushi Shibukawa, Hyojeong Shon, Hideharu Mikami, “Development of ultra-large field-of-view focusing lens by complex wavefront compensation towards mouse brain cortex-wide imaging,” Optics & Photonics Japan, (2023).",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2023-04",
+    "type": "conferences",
+    "year": 2023,
+    "title": "Development of ultrafast multiphoton microscopy for large-scale, single-cell-...",
+    "source": "国際会議・一般",
+    "citation": "Eisuke Takahashi, Yuki Yoneyama, Ayumu Ishijima, Atsushi Shibukawa, Hideharu ...",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2023-05",
+    "type": "conferences",
+    "year": 2023,
+    "title": "Experimental Validation of a Fast 3D Multi-Cell Search and Tracking Algorithm using Random Access Focusing",
+    "source": "国内会議・一般",
+    "citation": "Yuki Yoneyama, Ryu Hirooka, Ayumu Ishijima, Atsushi Shibukawa, Hideharu Mikami, “Experimental Validation of a Fast 3D Multi-Cell Search and Tracking Algorithm using Random Access Focusing,” Optics & Photonics Japan, (2023).",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2023-05",
+    "type": "conferences",
+    "year": 2023,
+    "title": "Proposal of a Fast 3D Multi-Cell Search and Tracking Algorithm using Random A...",
+    "source": "国際会議・一般",
+    "citation": "Ryu Hirooka, Yuki Yoneyama, Ayumu Ishijima, Atsushi Shibukawa, Hideharu Mikam...",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2023-06",
+    "type": "conferences",
+    "year": 2023,
+    "title": "Proposal of a Fast 3D Multi-Cell Search and Tracking Algorithm using Random Access Focusing and Its Validation by Numerical Simulation",
+    "source": "国内会議・一般",
+    "citation": "Ryu Hirooka, Yuki Yoneyama, Ayumu Ishijima, Atsushi Shibukawa, Hideharu Mikami, “Proposal of a Fast 3D Multi-Cell Search and Tracking Algorithm using Random Access Focusing and Its Validation by Numerical Simulation,” Optics & Photonics Japan, (2023).",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2023-07",
+    "type": "conferences",
+    "year": 2023,
+    "title": "多段階深層学習ネットワークによる高速・高解像度 蛍光顕微イメージング",
+    "source": "国内会議・一般",
+    "citation": "村山 風輝，広岡 隆，冨菜 雄介，渋川 敦史，三上 秀治，\"多段階深層学習ネットワークによる高速・高解像度 蛍光顕微イメージング\"，第32回日本バイオイメージング学会学術集会，(2023)",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2022-06",
+    "type": "conferences",
+    "year": 2022,
+    "title": "Development of a 3D real-time cell tracking and light irradiation system for ...",
+    "source": "国際会議・一般",
+    "citation": "Yuki Yoneyama, Atsushi Shibukawa, Hideharu Mikami “Development of a 3D real-t...",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2022-08",
+    "type": "conferences",
+    "year": 2022,
+    "title": "LED光源を用いたアーキロドプシン3（AR3）による長時間膜電位計測法の確立",
+    "source": "国内会議・一般",
+    "citation": "川西 志歩，小島 慧一，渋川 敦史，坂本 雅行，須藤 雄気，“LED光源を用いたアーキロドプシン3（AR3）による長時間膜電位計測法の確立,” 第43回生体膜と薬物の相互作用シンポジウム, (2022).",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2022-09",
+    "type": "conferences",
+    "year": 2022,
+    "title": "LED光源を用いた微生物型ロドプシンAR3による膜電位の長時間イメージング",
+    "source": "国内会議・一般",
+    "citation": "川西 志歩, 小島 慧一, 渋川 敦史, 坂本 雅行, 須藤 雄気，“LED光源を用いた微生物型ロドプシンAR3による膜電位の長時間イメージング,” 第60回日本生物物理学会年会, (2022).",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2022-07",
+    "type": "conferences",
+    "year": 2022,
+    "title": "Numerical Simulations of Optoelectronic AI Hardware using Transmission Matrix...",
+    "source": "国際会議・一般",
+    "citation": "Masanori Takabayashi, Rio Tomioka, Kaito Inoue, and Atsushi Shibukawa, “Numer...",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2022-08",
+    "type": "conferences",
+    "year": 2022,
+    "title": "Numerical Simulations of Optoelectronic AI Hardware using Transmission Matrix...",
+    "source": "国際会議・一般",
+    "citation": "Masanori Takabayashi, Rio Tomioka, Kaito Inoue, and Atsushi Shibukawa, “Numer...",
+    "doi": null
+  },
+  {
+    "id": "journal-2021-----02",
+    "type": "journals",
+    "year": 2021,
+    "title": "Functional expression of the eukaryotic proton pump rhodopsin OmR2 in Escherichia coli and its photochemical characterization",
+    "source": "Scientific Reports",
+    "citation": "Masuzu Kikuchi, Keiichi Kojima, Shin Nakao, Susumu Yoshizawa, Shiho Kawanishi, Atsushi Shibukawa, Takashi Kikukawa and Yuki Sudo, “Functional expression of the eukaryotic proton pump rhodopsin OmR2 in Escherichia coli and its photochemical characterization,” Scientific Reports, Vol. 11, 14765 (2021).",
+    "doi": null
+  },
+  {
+    "id": "invited-talks------2021-12",
+    "type": "invited",
+    "year": 2021,
+    "title": "Ultrafast wavefront control involving scattering media",
+    "source": "国際会議",
+    "citation": "（招待講演） Atsushi Shibukawa, Mooseok Jang, Hideharu Mikami, Yuki Sudo, “Ultrafast wavefront control involving scattering media,” International Symposium on Imaging, Sensing, and Optical Memory 2021, online (2021).",
+    "doi": null
+  },
+  {
+    "id": "invited-talks------2021-13",
+    "type": "invited",
+    "year": 2021,
+    "title": "コンプレックス波面整形による光散乱との共生",
+    "source": "その他",
+    "citation": "渋川敦史, “コンプレックス波面整形による光散乱との共生,”コニカミノルタカレッジ「先端光学」 (2021).",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2021-10",
+    "type": "conferences",
+    "year": 2021,
+    "title": "Detection of membrane potential-dependent rhodopsin fluorescence with LED system for long term imaging",
+    "source": "国内会議・一般",
+    "citation": "Shiho Kawanishi, Keiichi Kojima, Atsushi Shibukawa, Masayuki Sakamoto, Yuki Sudo，“Detection of membrane potential-dependent rhodopsin fluorescence with LED system for long term imaging,” The 59th Annual Meeting of the Biophysical Society of Japan, (2021).",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2021-11",
+    "type": "conferences",
+    "year": 2021,
+    "title": "LED光源を用いたアーキロドプシン3由来の膜電位感受性蛍光の観察",
+    "source": "国内会議・一般",
+    "citation": "川西志歩, 小島慧一, 渋川 敦史, 坂本雅行, 須藤雄気，“LED光源を用いたアーキロドプシン3由来の膜電位感受性蛍光の観察,” 第12回日本生物物理学会 中国四国支部大会, (2021).",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2021-09",
+    "type": "conferences",
+    "year": 2021,
+    "title": "Megahertz Wavefront Control through Scattering Media",
+    "source": "国際会議・一般",
+    "citation": "Atsushi Shibukawa, Hideharu Mikami, Mooseok Jang, Yuki Sudo “Megahertz Wavefr...",
+    "doi": null
+  },
+  {
+    "id": "journal-2020-----03",
+    "type": "journals",
+    "year": 2020,
+    "title": "Green-Sensitive, Long-Lived, Step-Functional Anion Channelrhodopsin-2 Variant as a High-Potential Neural Silencing Tool",
+    "source": "The Journal of Physical Chemistry Letters",
+    "citation": "Keiichi Kojima, Natsuki Miyoshi, Atsushi Shibukawa, Srikanta Chowdhury, Masaki Tsujimura, Tomoyasu Noji, Hiroshi Ishikita, Akihiro Yamanaka, and Yuki Sudo, “Green-Sensitive, Long-Lived, Step-Functional Anion Channelrhodopsin-2 Variant as a High-Potential Neural Silencing Tool,” The Journal of Physical Chemistry Letters, Vol. 11, pp. 6214–6218 (2020).",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2020-12",
+    "type": "conferences",
+    "year": 2020,
+    "title": "Optical focusing and fluorescence imaging through a 2mm thick chicken tissue slice by submillisecond wavefront shaping system",
+    "source": "国内会議・一般",
+    "citation": "Atsushi Shibukawa, Keiichi Kojima, Yuki Sudo，“Optical focusing and fluorescence imaging through a 2mm thick chicken tissue slice by submillisecond wavefront shaping system,” The 58th Annual Meeting of the Biophysical Society of Japan, (2020).",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2020-13",
+    "type": "conferences",
+    "year": 2020,
+    "title": "神経抑制型光遺伝学ツール開発：長いチャネル開時間を示すステップファンクション型緑色光感受性アニオンチャネルの創成",
+    "source": "国内会議・一般",
+    "citation": "小島 慧一, 三好 菜月，渋川 敦史, チョドリ スリカンタ，渡邊 宙志，石北 央，山中 章宏，須藤 雄気，“神経抑制型光遺伝学ツール開発：長いチャネル開時間を示すステップファンクション型緑色光感受性アニオンチャネルの創成,” 日本薬学会第140年会, (2020).",
+    "doi": null
+  },
+  {
+    "id": "journal-2019------02",
+    "type": "journals",
+    "year": 2019,
+    "title": "Photochemical Characterization of a New Heliorhodopsin from the Gram-Negative Eubacterium Bellilinea caldifistulae (BcHeR) and Comparison with Heliorhodopsin-48C12",
+    "source": "Biochemistry",
+    "citation": "Atsushi Shibukawa, Keiichi Kojima, Yu Nakajima, Yosuke Nishimura, Susumu Yoshizawa, and Yuki Sudo, “Photochemical Characterization of a New Heliorhodopsin from the Gram-Negative Eubacterium Bellilinea caldifistulae (BcHeR) and Comparison with Heliorhodopsin-48C12,” Biochemistry, Vol. 58, pp. 2934–2943 (2019).",
+    "doi": null
+  },
+  {
+    "id": "journal-2019-----04",
+    "type": "journals",
+    "year": 2019,
+    "title": "Quantitation of the neural silencing activity of anion channelrhodopsins in Caenorhabditis elegans and their applicability for long-term illumination",
+    "source": "Scientific Reports",
+    "citation": "Taro Yamanashi, Misayo Maki, Keiichi Kojima, Atsushi Shibukawa, Takashi Tsukamoto, Srikanta Chowdhury, Akihiro Yamanaka, Shin Takagi and Yuki Sudo, “Quantitation of the neural silencing activity of anion channelrhodopsins in Caenorhabditis elegans and their applicability for long-term illumination,” Scientific Reports, Vol. 9, 7863 (2019).",
+    "doi": null
+  },
+  {
+    "id": "journal-2019-----05",
+    "type": "journals",
+    "year": 2019,
+    "title": "The Unlimited Potential of Microbial Rhodopsins as Optical Tools",
+    "source": "Biochemistry",
+    "citation": "Keiichi Kojima, Atsushi Shibukawa, and Yuki Sudo, “The Unlimited Potential of Microbial Rhodopsins as Optical Tools,” Biochemistry, Vol. 59, pp. 218–229 (2019).",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2019-14",
+    "type": "conferences",
+    "year": 2019,
+    "title": "アニオンチャネルロドプシン(ACR)の超高感度光神経抑制活性と低光毒性",
+    "source": "国内会議・一般",
+    "citation": "山梨 太郎, 真木 美紗子，小島 慧一, 渋川 敦史, 塚本 卓，チョドリ スリカンタ，山中 章宏，高木 新，須藤 雄気，“アニオンチャネルロドプシン(ACR)の超高感度光神経抑制活性と低光毒性,”第11回日本生物物理学会中四国支部大会, (2019).",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2019-15",
+    "type": "conferences",
+    "year": 2019,
+    "title": "線虫C. elegansを用いた光駆動型アニオンチャネルによる超高感度かつ低毒性な光神経抑制の実証",
+    "source": "国内会議・一般",
+    "citation": "山梨 太郎, 真木 美紗子，小島 慧一, 渋川 敦史, 塚本 卓，高木 新，須藤 雄気，“線虫C. elegansを用いた光駆動型アニオンチャネルによる超高感度かつ低毒性な光神経抑制の実証,” 日本動物学会第90回大阪大会, (2019).",
+    "doi": null
+  },
+  {
+    "id": "journal-2018-----06",
+    "type": "journals",
+    "year": 2018,
+    "title": "Virtual phase conjugation based optical tomography for single-shot three-dimensional imaging",
+    "source": "Optics Express",
+    "citation": "Yuta Goto, Atsushi Okamoto, Atsushi Shibukawa, Kazuhisa Ogawa, and Akihisa Tomita, “Virtual phase conjugation based optical tomography for single-shot three-dimensional imaging,” Optics Express, Vol. 26, pp. 3779-3790 (2018).",
+    "doi": null
+  },
+  {
+    "id": "journal-2018------03",
+    "type": "journals",
+    "year": 2018,
+    "title": "Wavefront engineering with disorder-engineered metasurfaces",
+    "source": "Nature Photonics",
+    "citation": "[共同筆頭著者]Mooseok Jang†, Yu Horie†, Atsushi Shibukawa†, Joshua Brake, Yan Liu, Seyedeh Mahsa Kamali, Amir Arbabi, Haowen Ruan, Andrei Faraon, and Changhuei Yang, “Wavefront engineering with disorder-engineered metasurfaces,” Nature Photonics, Vol. 12, pp. 84-90 (2018).",
+    "doi": null
+  },
+  {
+    "id": "invited-talks------2018-14",
+    "type": "invited",
+    "year": 2018,
+    "title": "Complex wavefront shaping with disorder-engineered metasurfaces",
+    "source": "国際会議",
+    "citation": "（招待講演） Atsushi Shibukawa, Mooseok Jang, Yu Horie, Andrei Faraon, and Changhuei Yang, “Complex wavefront shaping with disorder-engineered metasurfaces,” International Symposium on Optical Memory 2018, Fukuoka, Japan (2018).",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2018-10",
+    "type": "conferences",
+    "year": 2018,
+    "title": "Impact and mechanism of phosphate binding to a light-driven anion transporter...",
+    "source": "国際会議・一般",
+    "citation": "Keiichi Kojima, Masaki Nakama, Marie Kurihara, Atsushi Shibukawa, Susumu Yosh...",
+    "doi": null
+  },
+  {
+    "id": "invited-talks------2017-15",
+    "type": "invited",
+    "year": 2017,
+    "title": "Wide-field high-resolution fluorescence imaging using wavefront control through a random metasurface",
+    "source": "国際会議",
+    "citation": "（招待講演） Mooseok Jang, Atsushi Shibukawa, Yu Horie, Andrei Faraon, and Changhuei Yang “Wide-field high-resolution fluorescence imaging using wavefront control through a random metasurface,” The 8th International Conference on Metamaterials, Photonic Crystals and Plasmonics, Seoul, South Korea (2017).",
+    "doi": null
+  },
+  {
+    "id": "journal-2016-----07",
+    "type": "journals",
+    "year": 2016,
+    "title": "Glare suppression by coherence gated negation",
+    "source": "Optica",
+    "citation": "Edward Haojiang Zhou, Atsushi Shibukawa, Joshua Brake, Haowen Ruan, and Changhuei Yang, “Glare suppression by coherence gated negation,” Optica, Vol. 3, pp. 1107-1112 (2016).",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2016-11",
+    "type": "conferences",
+    "year": 2016,
+    "title": "Experiment on depth-measurement of cover glass by virtual phase conjugation f...",
+    "source": "国際会議・一般",
+    "citation": "Yuta Goto, Atsushi Okamoto, Atsushi Shibukawa, Jin Nozawa, Kazuhisa Ogawa, Ak...",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2016-12",
+    "type": "conferences",
+    "year": 2016,
+    "title": "Fluorescence and optical-resolution photoacoustic imaging through capillary w...",
+    "source": "国際会議・一般",
+    "citation": "Nicolino Stasio, Atsushi Shibukawa, Ioannis N. Papadopoulos, Salma Farahi, Ol...",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2016-13",
+    "type": "conferences",
+    "year": 2016,
+    "title": "Highly accurate spatial mode generation using spatial cross modulation method...",
+    "source": "国際会議・一般",
+    "citation": "Hiroki Sakuma, Atsushi Okamoto, Atsushi Shibukawa, Yuta Goto, and Akihisa Tom...",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2016-14",
+    "type": "conferences",
+    "year": 2016,
+    "title": "Reconfigurable Spatial Mode Conversion using a Phase-Type Spatial Light Modul...",
+    "source": "国際会議・一般",
+    "citation": "Tomohiro Maeda, Atsushi Okamoto, Yuki Hirasaki, Atsushi Shibukawa, and Akihis...",
+    "doi": null
+  },
+  {
+    "id": "journal-2015------04",
+    "type": "journals",
+    "year": 2015,
+    "title": "Towards new applications using capillary waveguides",
+    "source": "Biomedical Optics Express",
+    "citation": "[共同筆頭著者]Nicolino Stasio†, Atsushi Shibukawa†, Ioannis N. Papadopoulos, Salma Farahi, Olivier Simandoux, Jean-Pierre Huignard, Emmanuel Bossy, Christophe Moser, and Demetri Psaltis, “Towards new applications using capillary waveguides,” Biomedical Optics Express, Vol. 6, pp. 4619-4631 (2015).",
+    "doi": null
+  },
+  {
+    "id": "journal-2015-----08",
+    "type": "journals",
+    "year": 2015,
+    "title": "Two-channel algorithm for single-shot, high-resolution measurement of optical wavefronts using two image sensors",
+    "source": "Applied Optics",
+    "citation": "Jin Nozawa, Atsushi Okamoto, Atsushi Shibukawa, Masanori Takabayashi, and Akihisa Tomita, “Two-channel algorithm for single-shot, high-resolution measurement of optical wavefronts using two image sensors,” Applied Optics, Vol. 54, pp. 8644-8652 (2015).",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2015-15",
+    "type": "conferences",
+    "year": 2015,
+    "title": "Experiment on three-dimensional display using spatial cross modulation method",
+    "source": "国際会議・一般",
+    "citation": "Yuta Kan, Atsushi Okamoto, Akihisa Tomita, Atsushi Shibukawa, and Hisatoshi F...",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2015-16",
+    "type": "conferences",
+    "year": 2015,
+    "title": "Experiment on three-dimensional display using spatial cross modulation method...",
+    "source": "国際会議・一般",
+    "citation": "Hiroki Sakuma, Atsushi Okamoto, Atsushi Shibukawa, Hisatoshi Funakoshi, Yuta ...",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2015-17",
+    "type": "conferences",
+    "year": 2015,
+    "title": "High-resolution and simultaneous measurement along the depth direction using ...",
+    "source": "国際会議・一般",
+    "citation": "Yuta Goto, Atsushi Okamoto, Atsushi Shibukawa, Akihisa Tomita, and Masanori T...",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2015-18",
+    "type": "conferences",
+    "year": 2015,
+    "title": "Multimodal imaging through a capillary waveguide using digital phase conjugat...",
+    "source": "国際会議・一般",
+    "citation": "Nicolino Stasio, Atsushi Shibukawa, Ioannis N. Papadopoulos, Olivier Simandou...",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2015-19",
+    "type": "conferences",
+    "year": 2015,
+    "title": "Optical tomography using a random diffuser and digital phase conjugation",
+    "source": "国際会議・一般",
+    "citation": "Yuta Goto, Atsushi Okamoto, Atsushi Shibukawa, Akihisa Tomita, and Kunihiro S...",
+    "doi": null
+  },
+  {
+    "id": "journal-2014-----09",
+    "type": "journals",
+    "year": 2014,
+    "title": "Background light reduction method with a double phase conjugate mirror and a phase plate for optical inter-satellite communications",
+    "source": "Japanese Journal of Applied Physics",
+    "citation": "Kaori Nishimaki, Atsushi Okamoto, Atsushi Shibukawa, Akihisa Tomita, Yoshihisa Takayama, and Masatoshi Bunsen, “Background light reduction method with a double phase conjugate mirror and a phase plate for optical inter-satellite communications,” Japanese Journal of Applied Physics, Vol. 53, 08MB13 (2014).",
+    "doi": null
+  },
+  {
+    "id": "journal-2014------05",
+    "type": "journals",
+    "year": 2014,
+    "title": "Digital phase conjugate mirror by parallel arrangement of two phase-only spatial light modulators",
+    "source": "Optics Express",
+    "citation": "Atsushi Shibukawa, Atsushi Okamoto, Yuta Goto, Satoshi Honma, and Akihisa Tomita, “Digital phase conjugate mirror by parallel arrangement of two phase-only spatial light modulators,” Optics Express, Vol. 22, pp. 11918-11929 (2014).",
+    "doi": null
+  },
+  {
+    "id": "journal-2014-----10",
+    "type": "journals",
+    "year": 2014,
+    "title": "Dynamically reconfigurable characteristics of a DPCM using Sn2P2S6 crystals and its application for optical inter-satellite communication",
+    "source": "Optical Review",
+    "citation": "Kaori Nishimaki, Atsushi Okamoto, Atsushi Shibukawa, Masanori Takabayashi, Akihisa Tomita, and Yoshihisa Takayama, “Dynamically reconfigurable characteristics of a DPCM using Sn2P2S6 crystals and its application for optical inter-satellite communication,” Optical Review, Vol. 21, No. 3, (2014).",
+    "doi": null
+  },
+  {
+    "id": "journal-2014------06",
+    "type": "journals",
+    "year": 2014,
+    "title": "Spatial cross modulation method using a random diffuser and phase-only spatial light modulator for constructing arbitrary complex fields",
+    "source": "Optics Express",
+    "citation": "Atsushi Shibukawa, Atsushi Okamoto, Masanori Takabayashi, and Akihisa Tomita, “Spatial cross modulation method using a random diffuser and phase-only spatial light modulator for constructing arbitrary complex fields,” Optics Express, Vol. 22, pp. 3968-3982 (2014).",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2014-20",
+    "type": "conferences",
+    "year": 2014,
+    "title": "Improvement of fidelity in digital phase conjugation by parallel alignment of...",
+    "source": "国際会議・一般",
+    "citation": "Atsushi Shibukawa, Atsushi Okamoto, Yuta Goto, Akihisa Tomita, Kunihiro Sato ...",
+    "doi": null
+  },
+  {
+    "id": "journal-2013------07",
+    "type": "journals",
+    "year": 2013,
+    "title": "Digital Image Diffusion Technique for Suppressing Interpage Crosstalk in Holographic Data Storage",
+    "source": "Japanese Journal of Applied Physics",
+    "citation": "Atsushi Shibukawa, Atsushi Okamoto, Yuta Wakayama, Akihisa Tomita, Hisatoshi Funakoshi, and Kunihiro Sato, “Digital Image Diffusion Technique for Suppressing Interpage Crosstalk in Holographic Data Storage,” Japanese Journal of Applied Physics, Vol. 52, 09LD03 (2013).",
+    "doi": null
+  },
+  {
+    "id": "journal-2013-----11",
+    "type": "journals",
+    "year": 2013,
+    "title": "Double-Referential Holography and Spatial Quadrature Amplitude Modulation",
+    "source": "Japanese Journal of Applied Physics",
+    "citation": "Keisuke Zukeran, Atsushi Okamoto, Masanori Takabayashi, Atsushi Shibukawa, Kunihiro Sato, and Akihisa Tomita, “Double-Referential Holography and Spatial Quadrature Amplitude Modulation,” Japanese Journal of Applied Physics, Vol. 52, 09LD13 (2013).",
+    "doi": null
+  },
+  {
+    "id": "reviews-and-commentaries-------2013-02",
+    "type": "reviews",
+    "year": 2013,
+    "title": "2重参照型ホログラフィにおける38値空間直交振幅変調信号の記録再生",
+    "source": "査読なし・招待論文",
+    "citation": "[招待論文]瑞慶覧 圭佑，岡本 淳，高林 正典，渋川 敦史，富田 章久，“2重参照型ホログラフィにおける38値空間直交振幅変調信号の記録再生，”映像情報メディア学会技術報告，Vol. 37, No. 10, 2月 2013.",
+    "doi": null
+  },
+  {
+    "id": "invited-talks------2013-16",
+    "type": "invited",
+    "year": 2013,
+    "title": "Progressive Hologram Recording and Reconstruction Using Complex Amplitude Generation and Detection Technologies",
+    "source": "国際会議",
+    "citation": "（招待講演） Atsushi Okamoto, Atsushi Shibukawa（登壇）, Akihisa Tomita, and Masanori Takabayashi, “Progressive Hologram Recording and Reconstruction Using Complex Amplitude Generation and Detection Technologies,” International Symposium on Optical Memory 2013, Incheon, South Korea (2013).",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2013-16",
+    "type": "conferences",
+    "year": 2013,
+    "title": "2重参照型ホログラフィックメモリにおける39値空間直交振幅変調信号の記録再生",
+    "source": "国内会議・一般",
+    "citation": "○瑞慶覧 圭佑，岡本 淳，渋川 敦史，富田 章久，“2重参照型ホログラフィックメモリにおける39値空間直交振幅変調信号の記録再生，”第48回応用物理学会北海道支部学術講演会/第9回日本光学会北海道地区 合同学術講演会，C-22，釧路，1月 2013．",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2013-21",
+    "type": "conferences",
+    "year": 2013,
+    "title": "Generation of Optical Full-Complex-Amplitude Signals by Real-Space Representa...",
+    "source": "国際会議・一般",
+    "citation": "Atsushi Shibukawa, Atsushi Okamoto, and Yuta Goto “Generation of Optical Full...",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2013-22",
+    "type": "conferences",
+    "year": 2013,
+    "title": "Holographic Modulation Method for Producing Collinear Patterns with Multi-Val...",
+    "source": "国際会議・一般",
+    "citation": "Atsushi Okamoto, Atsushi Shibukawa, ○Yu Wang, Akihisa Tomita, Masanori Takaba...",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2013-17",
+    "type": "conferences",
+    "year": 2013,
+    "title": "デジタル空間スペクトル拡散技術によるホログラフィックメモリにおける記憶容量の飛躍的向上",
+    "source": "国内会議・一般",
+    "citation": "渋川 敦史，岡本 淳，若山 雄太，富田 章久，“デジタル空間スペクトル拡散技術によるホログラフィックメモリにおける記憶容量の飛躍的向上，”第48回応用物理学会北海道支部学術講演会/第9回日本光学会北海道地区 合同学術講演会， (2013)．",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2013-18",
+    "type": "conferences",
+    "year": 2013,
+    "title": "ランダムディユーザを用いた空間クロスモジュレーションによる光複素振幅生成技術の提案とその応用",
+    "source": "国内会議・一般",
+    "citation": "渋川 敦史，岡本 淳，後藤 優太，富田 章久，佐藤 邦宏，“ランダムディユーザを用いた空間クロスモジュレーションによる光複素振幅生成技術の提案とその応用，” Optics & Photonics Japan (2013)．",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2013-19",
+    "type": "conferences",
+    "year": 2013,
+    "title": "光複素振幅生成のための空間位相変調器の並列配置によるデュアルフェイズモジュレーション",
+    "source": "国内会議・一般",
+    "citation": "岡本淳，○渋川敦史，“光複素振幅生成のための空間位相変調器の並列配置によるデュアルフェイズモジュレーション，”日本光学会年次学術講演会，14pPD2，奈良，11月 2013．",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2013-20",
+    "type": "conferences",
+    "year": 2013,
+    "title": "拡散画像のデジタル位相共役再生技術を用いたノイズ低減",
+    "source": "国内会議・一般",
+    "citation": "渋川 敦史，岡本 淳，富田 章久，“拡散画像のデジタル位相共役再生技術を用いたノイズ低減，”平成25年度電気・情報関係学会北海道支部連合大会，(2013)．",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2013-21",
+    "type": "conferences",
+    "year": 2013,
+    "title": "空間スペクトル拡散光のデジタル位相共役再生による光断層撮影技術",
+    "source": "国内会議・一般",
+    "citation": "○後藤優太，岡本 淳，渋川敦史，富田 章久，“空間スペクトル拡散光のデジタル位相共役再生による光断層撮影技術，”平成25年度電気・情報関係学会北海道支部連合大会，125，室蘭，10月 2013．",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2013-22",
+    "type": "conferences",
+    "year": 2013,
+    "title": "空間スペクトル拡散光のデジタル位相共役再生を用いた光断層撮影技術",
+    "source": "国内会議・一般",
+    "citation": "○後藤優太，岡本淳，渋川敦史，富田章久，“空間スペクトル拡散光のデジタル位相共役再生を用いた光断層撮影技術，”日本光学会年次学術講演会，13pP19，奈良，11月 2013．",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2012-23",
+    "type": "conferences",
+    "year": 2012,
+    "title": "2重参照型ホログラフィにおける分散型位相シフト法によるシンボル誤り率の改善",
+    "source": "国内会議・一般",
+    "citation": "○瑞慶覧 圭佑，岡本 淳，富田 章久，渋川 敦史，文仙 正俊，“2重参照型ホログラフィにおける分散型位相シフト法によるシンボル誤り率の改善，”平成24年度電気・情報関係学会北海道支部連合大会，21，札幌，10月 2012．",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2012-23",
+    "type": "conferences",
+    "year": 2012,
+    "title": "38-Level Spatial Quadrature-Amplitude Modulation Recording with Double-Refere...",
+    "source": "国際会議・一般",
+    "citation": "○Keisuke Zukeran, Atsushi Okamoto, Masanori Takabayashi, Atsushi Shibukawa, a...",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2012-24",
+    "type": "conferences",
+    "year": 2012,
+    "title": "Interpage crosstalk suppression by spatial spectrum diffusion and digital pha...",
+    "source": "国際会議・一般",
+    "citation": "Atsushi Shibukawa, Atsushi Okamoto, Yuta Wakayama, Akihisa Tomita, Hisatoshi ...",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2012-25",
+    "type": "conferences",
+    "year": 2012,
+    "title": "Spatial Spectrum Diffusion and Digital Phase Conjugate Reconstruction for Sup...",
+    "source": "国際会議・一般",
+    "citation": "Atsushi Shibukawa, Atsushi Okamoto, and Yuta Wakayama “Spatial Spectrum Diffu...",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2012-24",
+    "type": "conferences",
+    "year": 2012,
+    "title": "空間直交振幅変調信号を用いた二重参照型ホログラフィックメモリの多重記録再生シミュレーション",
+    "source": "国内会議・一般",
+    "citation": "○瑞慶覧 圭佑，岡本 淳，渋川 敦史，高林 正典，富田 章久，“空間直交振幅変調信号を用いた二重参照型ホログラフィックメモリの多重記録再生シミュレーション，“第47回応用物理学会北海道支部学術講演会/第8回日本光学会北海道地区 合同学術講演会，B-28，札幌，1月，2012．",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2012-25",
+    "type": "conferences",
+    "year": 2012,
+    "title": "超高記録密度ホログラフィックメモリ実現を目指した光学的クロストークノイズ低減手法",
+    "source": "国内会議・一般",
+    "citation": "渋川 敦史，岡本 淳，富田 章久，高林 正典，佐藤 邦宏，“超高記録密度ホログラフィックメモリ実現を目指した光学的クロストークノイズ低減手法，”第47回応用物理学会北海道支部学術講演会/第8回日本光学会北海道地区 合同学術講演会， (2012)．",
+    "doi": null
+  },
+  {
+    "id": "journal-2011------08",
+    "type": "journals",
+    "year": 2011,
+    "title": "Multilayer Collinear Holographic Memory with Movable Random Phase Mask",
+    "source": "Japanese Journal of Applied Physics",
+    "citation": "Atsushi Shibukawa, Atsushi Okamoto, Akihisa Tomita, Masanori Takabayashi, and Kunihiro Sato, “Multilayer Collinear Holographic Memory with Movable Random Phase Mask,” Japanese Journal of Applied Physics, Vol. 50, 09ME10 (2011).",
+    "doi": null
+  },
+  {
+    "id": "reviews-and-commentaries-------2011-03",
+    "type": "reviews",
+    "year": 2011,
+    "title": "多層化コリニアホログラムによる超高密度記録",
+    "source": "解説",
+    "citation": "岡本 淳，渋川 敦史，“多層化コリニアホログラムによる超高密度記録，”光学，40巻，11号，pp．591-593, 2011.",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2011-26",
+    "type": "conferences",
+    "year": 2011,
+    "title": "Double‐Referential Collinear Holographic Memory and Spatial Quadrature Amplit...",
+    "source": "国際会議・一般",
+    "citation": "○Keisuke Zukeran, Atsushi Okamoto, Atsushi Shibukawa, Masanori Takabayashi, “...",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2011-27",
+    "type": "conferences",
+    "year": 2011,
+    "title": "Evaluation of the Performance in Multilayer Collinear Holographic Memory with...",
+    "source": "国際会議・一般",
+    "citation": "Atsushi Shibukawa, Atsushi Okamoto, Akihisa Tomita, Masanori Takabayashi, Kun...",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2011-28",
+    "type": "conferences",
+    "year": 2011,
+    "title": "High-Speed Full Motion Analysis Based on FFT-BPM for Collinear Holographic Me...",
+    "source": "国際会議・一般",
+    "citation": "○Hisatoshi Funakoshi, Atsushi Okamoto, Masanori Takabayashi, Yuta Wakayama, A...",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2011-26",
+    "type": "conferences",
+    "year": 2011,
+    "title": "大幅な記録密度向上を目指した多層化コリニアホログラフィックメモリに関する研究",
+    "source": "国内会議・一般",
+    "citation": "渋川 敦史，岡本 淳，富田 章久，高林 正典，“大幅な記録密度向上を目指した多層化コリニアホログラフィックメモリに関する研究，”平成23年度電気・情報関係学会北海道支部連合大会， (2011)．",
+    "doi": null
+  },
+  {
+    "id": "journal-2010-----12",
+    "type": "journals",
+    "year": 2010,
+    "title": "Nanosized hexagonal plateletlike ZnO for nanophosphor applications",
+    "source": "Journal of Vacuum Science and Technology B",
+    "citation": "Gui Han, Atsushi Shibukawa, Morihiro Okada, Yoichiro Neo, Toru Aoki, Hidenori Mimura, “Nanosized hexagonal plateletlike ZnO for nanophosphor applications,” Journal of Vacuum Science and Technology B, Vol. 28, C2C16–C2C19 (2010).",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2010-29",
+    "type": "conferences",
+    "year": 2010,
+    "title": "Full Motion Analysis for Holographic Memory by Three-Dimensional Fast Fourier...",
+    "source": "国際会議・一般",
+    "citation": "○Atsushi Okamoto, Junya Tanaka, Hisatoshi Funakoshi, Akihisa Tomita, and Atsu...",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2010-30",
+    "type": "conferences",
+    "year": 2010,
+    "title": "Low Inter-page Crosstalk Recording by Multi-layer Collinear Holographic Memory",
+    "source": "国際会議・一般",
+    "citation": "Atsushi Shibukawa, Atsushi Okamoto, Akihisa Tomita, Masanori Takabayashi and ...",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2010-27",
+    "type": "conferences",
+    "year": 2010,
+    "title": "超高密度記録に向けた多層化コリニアホログラフィにおけるページ配置の最適設計",
+    "source": "国内会議・一般",
+    "citation": "渋川 敦史，岡本 淳，富田 章久，高林 正典，佐藤 邦宏，“超高密度記録に向けた多層化コリニアホログラフィにおけるページ配置の最適設計，” Optics & Photonics Japan，(2010)．",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2009-31",
+    "type": "conferences",
+    "year": 2009,
+    "title": "Fundamental Experiment on Rewritable Collinear Holographic Data Storage",
+    "source": "国際会議・一般",
+    "citation": "○Masanori Takabayashi, Atsushi Okamoto and Atsushi Shibukawa, “Fundamental Ex...",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2009-32",
+    "type": "conferences",
+    "year": 2009,
+    "title": "Shift selectivity in multi-layered collinear holographic system by medium shi...",
+    "source": "国際会議・一般",
+    "citation": "Atsushi Shibukawa, Atsushi Okamoto, Masanori Takabayashi, Junya Tanaka and Ku...",
+    "doi": null
+  },
+  {
+    "id": "conference-presentations-----------2009-28",
+    "type": "conferences",
+    "year": 2009,
+    "title": "空間光位相変調器を用いた焦点シフトによるコリニアホログラム空間多重記録",
+    "source": "国内会議・一般",
+    "citation": "渋川 敦史，岡本 淳，高林 正典，田中 順也，佐藤 邦宏，“空間光位相変調器を用いた焦点シフトによるコリニアホログラム空間多重記録，” Optics & Photonics Japan，(2009)．",
+    "doi": null
+  }
+]
