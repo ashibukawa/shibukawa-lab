@@ -52,9 +52,10 @@ export const culture=[
 ];
 export const people=[
  {id:'shibukawa',name:{en:'Atsushi Shibukawa',ja:'渋川 敦史'},role:{en:'Associate Professor (PI)',ja:'准教授（PI）'},group:'pi'},
- {id:'maeda',name:{en:'Tomohiro Maeda',ja:'前田 智弘'},role:{en:'Assistant Professor',ja:'特任助教'},group:'faculty'},
- {id:'tachibe',name:{en:'Kojiro Tachibe',ja:'立部 耕二郎'},role:{en:'Undergraduate Student',ja:'学部4年生'},group:'students'},
- {id:'yonezawa',name:{en:'Yuto Yonezawa',ja:'米澤 悠斗'},role:{en:'Undergraduate Student',ja:'学部4年生'},group:'students'},
- {id:'moriyama',name:{en:'Kandai Moriyama',ja:'森山 幹大'},role:{en:'Undergraduate Student',ja:'学部4年生'},group:'students'},
- {id:'tokumaru',name:{en:'Kaiyu Tokumaru',ja:'徳丸 佳勇'},role:{en:'Undergraduate Student',ja:'学部1年生'},group:'students'},
+ {id:'maeda',name:{en:'Tomohiro Maeda',ja:'前田 智弘'},role:{en:'Assistant Professor',ja:'特任助教'},group:'staff'},
+ {id:'tai',name:{en:'Rie Tai',ja:'太居 理恵'},role:{en:'Secretary',ja:'秘書'},group:'staff'},
+ {id:'tachibe',name:{en:'Kojiro Tachibe',ja:'立部 耕二郎'},role:{en:'Undergraduate Student (MPE)',ja:'学部4年生（医光/医工融合）'},group:'students'},
+ {id:'yonezawa',name:{en:'Yuto Yonezawa',ja:'米澤 悠斗'},role:{en:'Undergraduate Student (Optical system)',ja:'学部4年生（光システム）'},group:'students'},
+ {id:'moriyama',name:{en:'Kandai Moriyama',ja:'森山 幹大'},role:{en:'Undergraduate Student (Optical system)',ja:'学部4年生（光システム）'},group:'students'},
+ {id:'tokumaru',name:{en:'Kaiyu Tokumaru',ja:'徳丸 佳勇'},role:{en:'Undergraduate Student (MPE)',ja:'学部1年生（医光/医工融合）'},group:'students'},
 ];
