@@ -20,6 +20,9 @@ jobs:
         with:
           node-version: '24'
           package-manager: npm
+        env:
+          PUBLIC_SITE_URL: 'https://shibukawa-lab.com'
+          PUBLIC_SITE_BASE: '/'
   deploy:
     needs: build
     runs-on: ubuntu-latest
