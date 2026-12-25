@@ -1,0 +1,21 @@
+/* Lab Culture v2.2 — retain the editorial grid and show genuine paragraphs. */
+.culture-interior .culture-intro {
+  font-size: 18px;
+  line-height: 1.9;
+  max-width: 900px;
+  margin-bottom: 38px !important;
+}
+.culture-interior .culture-row .culture-paragraphs {
+  grid-column: 3;
+  min-width: 0;
+}
+.culture-interior .culture-row .culture-paragraphs p {
+  font-size: 16px;
+  line-height: 1.9;
+  margin: 0 0 16px;
+}
+.culture-interior .culture-row .culture-paragraphs p:last-child {margin-bottom: 0;}
+@media (max-width: 760px) {
+  .culture-interior .culture-row .culture-paragraphs {grid-column: 2;}
+  .culture-interior .culture-intro {font-size: 17px;}
+}

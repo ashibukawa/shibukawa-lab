@@ -1,68 +1,131 @@
 ---
+import { sortNewsItems } from '../data/newsSort';
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 import { common, research, news, culture, people, localUrl, type Locale, type PageName } from '../data/site';
 import publications from '../data/publications.json';
+import { photos } from '../data/photos';
+import { researcherLinks } from '../data/researcherLinks';
 interface Props{lang:Locale;page:Exclude<PageName,'home'>}
 const {lang,page}=Astro.props;
 const base=import.meta.env.BASE_URL;
 const t=common[lang];
 const img=(f:string)=>`${base.endsWith('/')?base:base+'/'}visuals/${f}`;
+const iphfLogoV17 = `${base.endsWith('/')?base:base+'/'}affiliations/iphf-v17.webp`;
+const photoSrc=(f:string)=>`${base.endsWith('/')?base:base+'/'}photos/${f}`;
+// Member photos are selected by filename (e.g. public/people/shibukawa.jpg).
+// Members without a photo keep the existing placeholder automatically.
+
+// Each affiliation logo links to its official website. Local logos are preferred.
+const affiliationLogoV15=(id:'iphf'|'pled'):string=>{
+  for(const ext of ['svg','webp','png','jpg','jpeg']) {
+    const name=`${id}.${ext}`;
+    if(existsSync(join(process.cwd(),'public','affiliations',name)))
+      return `${base.endsWith('/')?base:base+'/'}affiliations/${name}`;
+  }
+  // Official institutional logo URL, used only if the local IPHF file is unavailable.
+  return id==='iphf'?'https://www.iphf.tokushima-u.ac.jp/wp/wp-content/themes/IPHF/assets/img/common/logo_iphf.svg':'';
+};
+
+const peoplePortraitUrl=(id:string):string|null=>{
+  const filename=['webp','jpg','jpeg','png']
+    .map(ext=>`${id}.${ext}`)
+    .find(name=>existsSync(join(process.cwd(),'public','people',name)));
+  return filename ? `${base.endsWith('/')?base:base+'/'}people/${filename}` : null;
+};
+const gallery=[...photos].sort((a,b)=>b.date.localeCompare(a.date));
 const lex={
-  research:{title:{en:'Research',ja:'研究'},lead:{en:'New optical tools for observing and manipulating light and living systems.',ja:'光と生命を観察し、操作するための新しい光学技術を創る。'}},
-  publications:{title:{en:'Publications',ja:'研究業績'},lead:{en:'Selected journal articles, reviews, invited lectures, and conference contributions.',ja:'原著論文、総説・解説、招待講演、学会発表の一覧です。'}},
-  people:{title:{en:'People',ja:'メンバー'},lead:{en:'A collaborative team exploring the frontiers of optical engineering.',ja:'光波エンジニアリングの新しい可能性を探究するメンバーを紹介します。'}},
-  news:{title:{en:'News',ja:'ニュース'},lead:{en:'Research milestones, talks, awards, grants, and life in the lab.',ja:'研究成果、学会発表、受賞、研究助成、研究室の出来事を紹介します。'}},
-  opportunities:{title:{en:'Opportunities',ja:'学生募集・研究参加'},lead:{en:'Join us in exploring new possibilities in optics, photonics, and imaging.',ja:'光学・フォトニクス・イメージングの新しい可能性を一緒に探究しませんか。'}},
-  contact:{title:{en:'Contact',ja:'お問い合わせ'},lead:{en:'Research collaborations, student opportunities, and general inquiries.',ja:'共同研究、進学・研究室見学、その他のお問い合わせはこちらへ。'}},
+  research:{title:{en:'Research',ja:'研究'}},
+  publications:{title:{en:'Publications',ja:'研究業績'}},
+  people:{title:{en:'People',ja:'メンバー'}},
+  news:{title:{en:'News',ja:'ニュース'}},
+  opportunities:{title:{en:'Opportunities',ja:'募集'}},
+  culture:{title:{en:'Lab Culture',ja:'研究室の文化'}},
+  photos:{title:{en:'Photos',ja:'写真'}},
+  contact:{title:{en:'Contact',ja:'お問い合わせ'}},
 }[page];
-const buckets=[{key:'journals',title:{en:'Journal Articles',ja:'原著論文'}},{key:'reviews',title:{en:'Reviews & Commentaries',ja:'総説・解説'}},{key:'invited',title:{en:'Invited Talks',ja:'招待講演'}},{key:'conferences',title:{en:'Conference Presentations',ja:'学会発表'}}] as const;
-const allNews=[...news].sort((a,b)=>b.date.localeCompare(a.date));
+const buckets=[{key:'journals',types:['journals','reviews'],title:{en:'Journal Articles',ja:'学術論文'}},{key:'conferences',types:['invited','conferences'],title:{en:'Conference Presentations',ja:'学会発表'}}] as const;
+const allNews=sortNewsItems(news);
 const groupedNews=Object.entries(Object.groupBy(allNews,item=>item.date.slice(0,4))).sort((a,b)=>Number(b[0])-Number(a[0]));
-const welcome=[
- {en:{title:'Undergraduate Students',desc:'Students entering undergraduate research projects.'},ja:{title:'学部4年生',desc:'卒業研究に取り組む学部学生を受け入れています。'}},
- {en:{title:'Master’s Students',desc:'Students interested in pursuing independent research at the master’s level.'},ja:{title:'修士課程',desc:'独創的な研究テーマに取り組みたい修士課程学生を歓迎します。'}},
- {en:{title:'PhD Students',desc:'Students seeking advanced research training and international scientific engagement.'},ja:{title:'博士課程',desc:'国際的な研究活動に挑戦する博士課程学生を歓迎します。'}},
- {en:{title:'International & Visiting Students',desc:'International degree applicants and prospective short-term research visitors.'},ja:{title:'留学生・海外からの短期滞在',desc:'海外からの進学希望者や短期研究滞在を希望する学生を歓迎します。'}},
-];
 ---
-<div class="page-hero container"><span class="eyebrow">{lang==='ja'?`渋川研究室 ／ ${lex.title.ja}`:`Shibukawa Lab / ${lex.title.en}`}</span><h1 class="page-title">{lex.title[lang]}</h1><p class="page-lead">{lex.lead[lang]}</p></div>
+<div class:list={['page-hero container',{'page-hero-compact':['people','news','opportunities','culture','photos','contact','publications'].includes(page)}]}><h1 class="page-title">{lex.title[lang]}</h1></div>
 {page==='research' && <div class="interior container">
-  {research.map((r,i)=><section class="research-long" id={r.key}><div class="research-long-visual"><img src={img(`research-${i+1}.svg`)} alt={lang==='en'?'Abstract placeholder (not experimental data)':'抽象画像のプレースホルダー（実験データではありません）'} loading="lazy"/></div><div class="research-long-info"><span class="index">{lang==='ja'?'研究分野':'Research area'} / {String(i+1).padStart(2,'0')}</span><h2>{r[lang].name}</h2><p>{r[lang].body}</p></div></section>)}
+  {research.map((r,i)=><section class="research-long" id={r.key}><div class="research-long-visual"><img src={img(`research-${i+1}.svg`)} alt={lang==='en'?'Abstract placeholder (not experimental data)':'抽象画像のプレースホルダー（実験データではありません）'} loading="lazy"/></div><div class="research-long-info"><h2>{r[lang].name}</h2><p>{r[lang].body}</p></div></section>)}
 </div>}
 {page==='publications' && <div class="interior container"><nav class="archive-nav" aria-label="Publication sections">{buckets.map(s=><a href={`#${s.key}`}>{s.title[lang]}</a>)}</nav>
-  {buckets.map(s=>{const records=publications.filter(item=>item.type===s.key);const years=[...new Set(records.map(r=>r.year))].sort((a,b)=>b-a);return <section class="archive-section" id={s.key}><h2>{s.title[lang]}</h2><p class="archive-count">{records.length} {lang==='ja'?'件 · 年度別':'entries · grouped by year'}</p>{years.map((y,j)=><details class="archive-year" open={j===0}><summary>{y} <span style="font-size:12px;font-weight:400;color:#8b999d">({records.filter(r=>r.year===y).length})</span></summary>{records.filter(r=>r.year===y).map(r=><article class="archive-entry"><h3>{r.title}</h3><p>{r.citation || r.source}</p>{r.doi && <a href={r.doi} target="_blank" rel="noopener noreferrer">DOI ↗</a>}</article>)}</details>)}</section>})}
+  {buckets.map(s=>{const records=publications.filter(item=>s.types.some(type=>type===item.type));const years=[...new Set(records.map(r=>r.year))].sort((a,b)=>b-a);return <section class="archive-section" id={s.key}><h2>{s.title[lang]}</h2><p class="archive-count">{records.length} {lang==='ja'?'件 · 年度別':'entries · grouped by year'}</p>{years.map((y,j)=><details class="archive-year" open={j===0}><summary>{y} <span style="font-size:12px;font-weight:400;color:#8b999d">({records.filter(r=>r.year===y).length})</span></summary>{records.filter(r=>r.year===y).map(r=><article class="archive-entry"><h3>{r.type==='invited' && <span class="invited-prefix-v08">(Invited Talks) </span>}{r.title}</h3><p>{r.citation || r.source}</p>{r.doi && <a href={r.doi} target="_blank" rel="noopener noreferrer">DOI ↗</a>}</article>)}</details>)}</section>})}
   <p class="data-note">{lang==='ja'?'この業績一覧は提供いただいたExcelから抽出した暫定データです。書誌情報、講演者、発表済みかどうかの確認を経て正式公開してください。将来の予定講演と「発表予定」のままの記録は、この公開用一覧から除外しています。':'This is a provisional bibliography transcribed from an academic record workbook. Verify bibliographic details, presenters, and presentation status before public release. Future talks and records explicitly marked as planned are excluded.'}</p>
 </div>}
-{page==='people' && <div class="interior container">
-  {([{group:'pi',title:'Principal Investigator'},{group:'faculty',title:'Faculty & Staff'},{group:'students',title:'Students'}] as const).map(s=><section class="team-section"><h2>{s.title[lang]}</h2><div class="team-grid">{people.filter(p=>p.group===s.group).map(p=><article class:list={['team-card',{main:s.group==='pi'}]}><div class="team-photo" aria-label="Photo placeholder"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="16" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M9 43c0-9 6-16 15-16s15 7 15 16" stroke="currentColor" stroke-width="1.5"/></svg></div><h3>{p.name[lang]}</h3><p>{p.role[lang]}</p></article>)}</div></section>)}
-  <p class="student-note">{lang==='ja'?'学生の氏名は2026年6月の資料にある苗字のみを暫定掲載しています。フルネーム・英語表記・最新学年は確認後更新します。顔写真は本人の公開同意を得てから追加します。':'Student names are currently shown in Japanese as recorded in the June 2026 source. Full names, romanization, and current academic standing will be updated after confirmation. Portraits will be added with consent.'}</p>
-  <!-- Alumni data structure reserved; deliberately hidden while there are no alumni. -->
+{page==='people' && <div class="interior container people-interior">
+  <section class="team-section">
+    <h2>{lang==='ja'?'教員':'Faculty'}</h2>
+    <div class="team-grid team-grid-faculty">
+      {people.filter(p=>p.group==='pi'||p.group==='faculty').map(p=><article class="team-card"><div class="team-photo" aria-label={peoplePortraitUrl(p.id)?undefined:(lang==='ja'?'写真準備中':'Portrait placeholder')}>{peoplePortraitUrl(p.id) ? <img src={peoplePortraitUrl(p.id) ?? undefined} alt={p.name[lang]} loading="lazy" decoding="async" /> : <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="16" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M9 43c0-9 6-16 15-16s15 7 15 16" stroke="currentColor" stroke-width="1.5"/></svg>}</div><div class="team-card-info"><h3>{p.name[lang]}</h3><p>{p.role[lang]}</p>
+        {(researcherLinks[p.id] ?? []).length > 0 && <nav class="faculty-links-v17" aria-label={lang==='ja'?'研究者プロフィール':'Researcher profiles'}>
+          {(researcherLinks[p.id] ?? []).map(link=><a href={link.url} target="_blank" rel="noopener noreferrer">{link.label} <span aria-hidden="true">↗</span></a>)}
+        </nav>}</div></article>)}
+    </div>
+  </section>
+  <section class="team-section">
+    <h2>{lang==='ja'?'学生':'Students'}</h2>
+    <div class="team-grid team-grid-students">
+      {people.filter(p=>p.group==='students').map(p=><article class="team-card"><div class="team-photo" aria-label={peoplePortraitUrl(p.id)?undefined:(lang==='ja'?'写真準備中':'Portrait placeholder')}>{peoplePortraitUrl(p.id) ? <img src={peoplePortraitUrl(p.id) ?? undefined} alt={p.name[lang]} loading="lazy" decoding="async" /> : <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="16" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M9 43c0-9 6-16 15-16s15 7 15 16" stroke="currentColor" stroke-width="1.5"/></svg>}</div><div class="team-card-info"><h3>{p.name[lang]}</h3><p>{p.role[lang]}</p></div></article>)}
+    </div>
+  </section>
+  <!-- Alumni content appears when alumni records become available. -->
 </div>}
 {page==='news' && <div class="interior container news-full">
-  {groupedNews.map(([y,items])=><section aria-labelledby={`news-year-${y}`}><h2 class="news-year" id={`news-year-${y}`}>{y}</h2><div class="news-list">{items?.map(item=><article class="news-row" id={item.id}><time class="news-date" datetime={item.date}>{item.dateLabel[lang]}</time><span class="news-category">{lang==='ja'?({LAB:'研究室',PEOPLE:'メンバー',TALKS:'講演',AWARDS:'受賞',GRANTS:'研究助成'} as Record<string,string>)[item.category]??item.category:item.category}</span><div><h3 class="news-title" style="margin:0">{item.title[lang]}</h3><p class="news-desc">{item.text[lang]}</p></div></article>)}</div></section>)}
+  {groupedNews.map(([y,items])=><section aria-labelledby={`news-year-${y}`}><h2 class="news-year" id={`news-year-${y}`}>{y}</h2><div class="news-list">{items?.map(item=><article class="news-row news-row-v08" id={item.id}><time class="news-date" datetime={item.date}>{item.dateLabel[lang]}</time><span class="news-category">{lang==='ja'?({LAB:'研究室',PEOPLE:'メンバー',TALKS:'講演',AWARDS:'受賞',GRANTS:'研究助成'} as Record<string,string>)[item.category]??item.category:item.category}</span><p class="news-single-v08">{item.text[lang] || item.title[lang]}{item.url && <a class="news-source-v18" href={item.url} target="_blank" rel="noopener noreferrer" aria-label={lang==='ja'?'関連する公式情報を見る':'View related source'}> ↗</a>}</p></article>)}</div></section>)}
   <p class="data-note">{lang==='ja'?'2025年以前の記録は研究室設立前のPIの活動を含みます。':'Events before April 2026 include activities of the PI prior to the establishment of Shibukawa Lab.'}</p>
 </div>}
-{page==='opportunities' && <div class="interior container opportunities-interior">
+{page==='opportunities' && <div class="interior container opportunities-interior compact-opportunities">
   <section class="editorial-block opportunities-first">
-    <span class="eyebrow">{lang==='ja'?'01 / 募集対象':'01 / Who we welcome'}</span>
-    <h2>{lang==='ja'?'募集対象':'Who we welcome'}</h2>
-    <p class="op-intro">{lang==='ja'?'渋川研究室では、好奇心を持って新しい研究に挑戦する学生や、海外からの研究滞在を希望する方を歓迎します。':'We welcome curious and motivated students and visiting researchers who want to explore new possibilities in optics and photonics.'}</p>
-    <div class="op-list">{welcome.map((w,i)=><div class="op-item"><span class="op-number">{String(i+1).padStart(2,'0')}</span><h3>{w[lang].title}</h3><p>{w[lang].desc}</p></div>)}</div>
-  </section>
-  <section class="editorial-block culture-block">
-    <span class="eyebrow">{lang==='ja'?'02 / 研究室の文化':'02 / Lab culture'}</span>
-    <h2>{lang==='ja'?'研究室の文化':'Lab culture'}</h2>
-    <p class="culture-intro">{lang==='ja'?'私たちは、挑戦的な研究と、互いを尊重しながら学び合う環境の両方を大切にしています。研究室の活動は、次の3つの考え方を基本としています。':'We believe that ambitious research and a supportive learning environment should develop together. Three principles guide how we work as a laboratory.'}</p>
-    {culture.map((c,i)=><div class="culture-row"><span class="number">{String(i+1).padStart(2,'0')}</span><h3>{c[lang].title}</h3><p>{c[lang].body}</p></div>)}
-  </section>
-  <section class="editorial-block join-instructions">
-    <span class="eyebrow">{lang==='ja'?'03 / 参加方法':'03 / How to join'}</span>
-    <h2>{lang==='ja'?'参加・お問い合わせ':'How to join'}</h2>
-    <p>{lang==='ja'?'研究室への進学、研究室見学、短期研究滞在などに関心のある方は、研究上の興味や希望する参加形態を添えてメールでご連絡ください。大学院入試や受け入れ条件などの正式な手続きは、徳島大学の最新案内をご確認ください。':'If you are interested in graduate study, an undergraduate project, or a short-term research stay, please email us with your research interests and intended pathway. Formal admission and hosting arrangements follow Tokushima University procedures.'}</p>
-    <p><a class="text-link" href="mailto:ashibukawa@tokushima-u.ac.jp">ashibukawa@tokushima-u.ac.jp <span class="arrow">↗</span></a></p>
+    <p class="op-contact-primary">{lang==='ja'?'学部学生・修士学生・博士課程・博士研究員としての参加や研究室滞在に関心のある方は、メールでお問い合わせください。':'If you are interested in joining the lab as an undergraduate student, master’s student, doctoral student, or postdoctoral researcher, or in visiting the lab, please contact us by email.'}</p>
+    <p><a class="op-email" href="mailto:ashibukawa@tokushima-u.ac.jp">ashibukawa@tokushima-u.ac.jp ↗</a></p>
   </section>
 </div>}
-{page==='contact' && <div class="interior container"><div class="contact-grid"><div>
-  <section class="contact-block"><h2>{lang==='ja'?'研究室':'Laboratory'}</h2><p class="big">{lang==='ja'?'光波エンジニアリングユニット':'Wavefront Engineering Unit'}</p><p>{lang==='ja'?'渋川研究室':'Shibukawa Lab'}</p><p>{lang==='ja'?'徳島大学':'Tokushima University'}</p></section>
-  <section class="contact-block"><h2>{lang==='ja'?'所属':'Affiliations'}</h2><p class="small">{lang==='ja'?'専任所属':'PRIMARY AFFILIATION'}</p><p>{lang==='ja'?'フォトニクス健康フロンティア研究院':'Institute of Photonics and Human Health Frontier (IPHF)'}</p><p class="small" style="margin-top:25px">{lang==='ja'?'併任所属':'CONCURRENT AFFILIATION'}</p><p>{lang==='ja'?'ポストLEDフォトニクス研究所（pLED）':'Institute of Post-LED Photonics (pLED)'}</p></section>
-  <section class="contact-block" style="border-bottom:0"><h2>{lang==='ja'?'メール':'Email'}</h2><a class="email-link" href="mailto:ashibukawa@tokushima-u.ac.jp">ashibukawa@tokushima-u.ac.jp ↗</a><p class="small" style="margin-top:15px">{lang==='ja'?'お問い合わせはメールにてお願いいたします。':'Please contact us by email.'}</p></section>
-</div><div><section class="contact-block" style="border:0"><h2>{lang==='ja'?'所在地':'Address'}</h2>{lang==='ja'?<><p class="big">〒770-8506<br/>徳島県徳島市南常三島町2丁目1番地</p><p>徳島大学 常三島キャンパス<br/>光応用棟 3階 308室</p></>:<><p class="big">Room 308, 3F<br/>Optical Applications Building</p><p>Tokushima University, Josanjima Campus<br/>2-1 Minamijosanjima-cho,<br/>Tokushima 770-8506, Japan</p></>}</section><div class="map-placeholder" role="img" aria-label={lang==='ja'?'地図のプレースホルダー':'Map placeholder'}><span>{lang==='ja'?'徳島大学 ／ 常三島キャンパス':'Tokushima University / Josanjima Campus'}</span></div><p class="map-caption">{lang==='ja'?'キャンパスの位置を示しています。光応用棟308室の訪問時には建物案内もご確認ください。':'Please check the building map before visiting Room 308.'}</p><div class="link-list"><a href="https://www.tokushima-u.ac.jp/access/campusmap_josanjima.html" target="_blank" rel="noopener noreferrer">{lang==='ja'?'大学キャンパスマップ':'Campus map'} ↗</a><a href="https://www.google.com/maps/search/?api=1&query=Tokushima+University+Josanjima+Campus" target="_blank" rel="noopener noreferrer">{lang==='ja'?'Googleマップ':'Google Maps'} ↗</a></div></div></div></div>}
+{page==='culture' && <div class="interior container culture-interior">
+  <p class="culture-intro">{lang==='ja'?"一人ひとりが研究室に自分の居場所を感じ、安心して毎日通い、新しいことに挑戦できる環境をつくること。それが、渋川研究室で最も大切にしたいことです。":"Our highest priority at Shibukawa Lab is to create an environment where everyone feels a sense of belonging, looks forward to coming to the lab each day, and feels comfortable taking on new challenges."}</p>
+  {culture.map(c=><section class="culture-row"><h2>{c[lang].title}</h2><div class="culture-paragraphs">{c[lang].body.split("\n\n").map(paragraph=><p>{paragraph}</p>)}</div></section>)}
+</div>}
+{page==='photos' && <div class="interior container photos-interior-v06">
+  {gallery.length>0 ?
+    <div class="photos-grid-v06">
+      {gallery.map(photo=><figure class="photo-entry-v06" id={photo.id}>
+        <img src={photoSrc(photo.file)} alt={photo.alt[lang]} loading="lazy"/>
+        <figcaption><span class="photo-date-v06">{photo.date}</span><span class="photo-caption-v06">{photo.title[lang]}</span></figcaption>
+      </figure>)}
+    </div>
+    : <p class="photos-empty-v06">{lang==='ja'?'写真は準備中です。':'Photos will be added here.'}</p>}
+</div>}
+{page==='contact' && <div class="interior container contact-interior-v06">
+  <div class="contact-compact-grid">
+    <div class="contact-column">
+      <section class="contact-section-v06">
+        <h2>{lang==='ja'?'所属':'Affiliations'}</h2>
+        <p class="contact-lab-v06">{lang==='ja'?'光波エンジニアリングユニット・渋川研究室':'Wavefront Engineering Unit · Shibukawa Lab'}</p>
+        <div class="affiliation-line-v06 affiliation-line-v15"><span class="affiliation-key-v06">{lang==='ja'?'専任':'Primary'}</span><div class="affiliation-content-v15"><a class="affiliation-logo-v15" href="https://www.iphf.tokushima-u.ac.jp/" target="_blank" rel="noopener noreferrer" aria-label="IPHF"><img src={iphfLogoV17} alt="IPHF" loading="lazy" /></a><div class="affiliation-copy-v15"><p>{lang==='ja'?'徳島大学 フォトニクス健康フロンティア研究院':'Institute of Photonics and Human Health Frontier, Tokushima University'}</p><a class="affiliation-url-v07" href="https://www.iphf.tokushima-u.ac.jp/" target="_blank" rel="noopener noreferrer">www.iphf.tokushima-u.ac.jp ↗</a></div></div></div>
+        <div class="affiliation-line-v06 affiliation-line-v15"><span class="affiliation-key-v06">{lang==='ja'?'併任':'Concurrent'}</span><div class="affiliation-content-v15"><a class="affiliation-logo-v15" href="https://www.pled.tokushima-u.ac.jp/" target="_blank" rel="noopener noreferrer" aria-label="pLED"><img src={affiliationLogoV15('pled')} alt="pLED" loading="lazy" /></a><div class="affiliation-copy-v15"><p>{lang==='ja'?'徳島大学 ポストLEDフォトニクス研究所（pLED）':'Institute of Post-LED Photonics (pLED), Tokushima University'}</p><a class="affiliation-url-v07" href="https://www.pled.tokushima-u.ac.jp/" target="_blank" rel="noopener noreferrer">www.pled.tokushima-u.ac.jp ↗</a></div></div></div>
+      </section>
+      <section class="contact-section-v06">
+        <h2>{lang==='ja'?'メール':'Email'}</h2>
+        <p><a class="contact-email-v06" href="mailto:ashibukawa@tokushima-u.ac.jp">ashibukawa@tokushima-u.ac.jp ↗</a></p>
+      </section>
+    </div>
+    <div class="contact-column">
+      <section class="contact-section-v06">
+        <h2>{lang==='ja'?'所在地':'Location'}</h2>
+        {lang==='ja'?
+          <p>〒770-8506<br/>徳島県徳島市南常三島町2丁目1番地<br/>徳島大学 常三島キャンパス<br/>光応用棟 3階 308室</p>
+        : <p>Room 308, 3rd Floor, Optical Applications Building<br/>Tokushima University, Josanjima Campus<br/>2-1 Minamijosanjima-cho, Tokushima 770-8506, Japan</p>}
+      </section>
+      <section class="contact-section-v06">
+        <h2>{lang==='ja'?'アクセス':'Access'}</h2>
+        <nav class="contact-links-v06" aria-label={lang==='ja'?'アクセスのリンク':'Access links'}>
+          <a href="https://www.tokushima-u.ac.jp/access/campusmap_josanjima.html" target="_blank" rel="noopener noreferrer">{lang==='ja'?'常三島キャンパスマップ':'Campus map'} ↗</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=34.0782475%2C134.562093" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>
+        </nav>
+      </section>
+    </div>
+  </div>
+</div>}

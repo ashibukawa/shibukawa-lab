@@ -1,0 +1,18 @@
+/* Lab Culture v2.3: no numbered 01/02/03 labels. */
+.culture-interior .culture-row {
+  grid-template-columns: minmax(190px, 0.65fr) minmax(0, 1.5fr);
+  column-gap: clamp(20px, 4vw, 54px);
+}
+.culture-interior .culture-row .culture-paragraphs {
+  grid-column: 2;
+}
+@media (max-width: 760px) {
+  .culture-interior .culture-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .culture-interior .culture-row h2,
+  .culture-interior .culture-row .culture-paragraphs {
+    grid-column: 1;
+  }
+}

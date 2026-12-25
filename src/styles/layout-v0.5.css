@@ -1,0 +1,81 @@
+/* Shibukawa Lab v0.5 — compact home hero and People pages */
+/* Keep the editorial identity and bring research to the first screen. */
+.home-stage {position:relative;isolation:isolate;min-height:340px;height:clamp(340px,32vw,415px);overflow:hidden;background:#163b42;color:#fff}
+.home-stage-image {position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:center 49%}
+.home-stage::after {content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(7,28,36,.90) 0%,rgba(7,30,38,.75) 43%,rgba(7,30,38,.2) 100%)}
+.home-stage-content {height:100%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-top:24px;padding-bottom:24px}
+.home-stage-institute {font-size:14px;letter-spacing:.015em;line-height:1.6;margin:0 0 17px;color:#e3edef;font-weight:500}
+.home-stage .home-headline {font-size:clamp(32px,3.2vw,45px);max-width:790px;font-weight:700;line-height:1.25;color:#fff;letter-spacing:-.03em;margin:0;overflow-wrap:normal}
+body:lang(ja) .home-stage .home-headline {font-size:clamp(29px,3vw,44px);letter-spacing:-.045em}
+.home-stage .home-lab-name {font-size:clamp(21px,2vw,29px);line-height:1.3;color:#e6f1ee;margin:9px 0 0;letter-spacing:-.01em}
+.home-stage-mission {font-size:clamp(15px,1.3vw,17px);line-height:1.6;max-width:650px;color:#e4efef;margin:15px 0 0}
+.home-stage-link {color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.75);font-size:15px;padding:4px 0;margin-top:13px;font-weight:600}
+.home-stage-link span{margin-left:10px}
+.home-section{padding-top:55px}
+.home-section::before{top:27px}
+.section-head{margin-bottom:25px}
+.research-grid{gap:28px}
+/* Extra navigation item: keep the font readable and fold into mobile menu earlier. */
+.main-nav a{font-size:16px}
+@media(max-width:1320px){.main-nav{display:none}.mobile-toggle{display:block;border:1px solid var(--line);background:transparent;font-size:19px;line-height:1.2;padding:8px 11px}.mobile-panel:not([hidden]){display:block;background:var(--paper);border-top:1px solid var(--line);padding:15px var(--side) 26px}.mobile-panel[hidden]{display:none!important}.mobile-panel a{display:block;padding:9px 0;font-size:16px}.lang-nav{margin-left:auto}}
+/* Internal pages: avoid repetitive breadcrumbs and big introductory voids. */
+.page-hero{padding:38px 0 27px}
+.page-hero-compact{padding:30px 0 20px}
+.page-hero .page-title{font-size:clamp(32px,3.25vw,44px);margin:0}
+.page-hero .page-lead{margin-top:9px}
+/* Compact faculty/students: show more people without extensive scrolling. */
+.people-interior{padding-top:22px;padding-bottom:80px}
+.people-interior .team-section{margin-bottom:32px}
+.people-interior .team-section h2{font-size:17px;margin:0 0 16px;padding-bottom:10px}
+.people-interior .team-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 30px}
+.people-interior .team-card{display:flex;align-items:center;gap:18px;min-width:0}
+.people-interior .team-card.main{grid-column:auto}
+.people-interior .team-photo,.people-interior .team-card.main .team-photo{flex:0 0 94px;width:94px;height:102px;aspect-ratio:auto;display:grid;place-items:center}
+.people-interior .team-photo svg{width:36px}
+.people-interior .team-card-info{min-width:0}
+.people-interior .team-card h3{font-size:clamp(19px,1.55vw,23px);line-height:1.3;margin:0 0 7px}
+.people-interior .team-card p{font-size:16px;line-height:1.5;color:#4d6058}
+/* Email-focused opportunities: no candidate-category grid or promo tagline. */
+.compact-opportunities{max-width:920px;padding-top:24px}
+.compact-opportunities .editorial-block{padding:0 0 55px;border-top:0}
+.compact-opportunities .op-contact-primary{font-size:18px;line-height:1.9;max-width:760px;margin:0 0 24px}
+.compact-opportunities .op-email{font-size:clamp(19px,2vw,26px);color:var(--teal);text-decoration:underline;text-underline-offset:5px;overflow-wrap:anywhere}
+.compact-opportunities .op-contact-note{font-size:15px;color:var(--muted);margin-top:22px}
+.culture-interior{padding-top:25px;max-width:1120px}
+.culture-interior .culture-intro{font-size:17px;max-width:900px;margin:0 0 25px!important}
+.culture-interior .culture-row{grid-template-columns:42px minmax(180px,.65fr) minmax(0,1.5fr)}
+.culture-interior .culture-row h2{font-size:21px;line-height:1.5;font-weight:650;letter-spacing:-.02em;margin:0}
+.culture-interior .culture-row p{font-size:16px;line-height:1.8}
+/* Top-of-home invitations are subdued and concise. */
+.join-band{padding:35px 0;margin-top:48px}
+.join-band h2{font-size:clamp(24px,2.7vw,33px);margin:0}
+.join-band p{margin-top:8px}
+@media(max-width:760px){
+  .home-stage{height:clamp(320px,80vw,420px)}
+  .home-stage::after{background:linear-gradient(90deg,rgba(7,28,36,.89),rgba(7,28,36,.68) 70%,rgba(7,28,36,.4))}
+  .home-stage-content{padding-top:20px;padding-bottom:20px}
+  .home-stage-institute{font-size:13px;margin-bottom:12px}
+  .home-stage .home-headline,body:lang(ja) .home-stage .home-headline{font-size:clamp(27px,6.4vw,38px)}
+  .home-stage .home-lab-name{font-size:23px;margin-top:6px}
+  .home-stage-mission{font-size:15px;margin-top:12px}
+  .home-section{padding-top:50px}
+  .home-section::before{top:22px}
+  .people-interior .team-grid{grid-template-columns:1fr;gap:16px}
+  .people-interior .team-photo,.people-interior .team-card.main .team-photo{width:78px;flex-basis:78px;height:88px}
+  .people-interior .team-card h3{font-size:20px}
+  .culture-interior .culture-row{grid-template-columns:34px 1fr;gap:10px 12px}
+  .culture-interior .culture-row p{grid-column:2}
+}
+@media(max-width:430px){
+  .home-stage{height:355px}
+  .home-stage .home-headline,body:lang(ja) .home-stage .home-headline{font-size:27px}
+  .home-stage-institute{font-size:12px}
+  .home-stage-mission{font-size:14px}
+  .home-stage .home-lab-name{font-size:22px}
+  .people-interior .team-card p{font-size:15px}
+}
+
+
+/* Member portraits: show uploaded photos without changing card size. */
+.people-interior .team-photo { overflow: hidden; }
+.people-interior .team-photo img { width: 100%; height: 100%; max-width: none; display: block; object-fit: cover; object-position: center 24%; }

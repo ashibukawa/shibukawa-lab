@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-label="電気通信普及財団: placeholder banner">
+  <rect width="960" height="320" fill="#f3f7f5"/>
+  <rect width="13" height="320" fill="#67827e"/>
+  <circle cx="841" cy="69" r="170" fill="#67827e" opacity="0.07"/>
+  <circle cx="790" cy="300" r="130" fill="#67827e" opacity="0.08"/>
+  <text x="58" y="61" fill="#60777c" font-size="23" font-family="Arial, 'Noto Sans JP', sans-serif" letter-spacing="2">RESEARCH SUPPORT</text>
+  <text x="58" y="155" fill="#173943" font-size="55" font-weight="700" font-family="Arial, 'Noto Sans JP', sans-serif">電気通信普及財団</text>
+  <text x="58" y="210" fill="#425e64" font-size="29" font-family="Arial, 'Noto Sans JP', sans-serif">Telecommunications Advancement Foundation</text>
+  <text x="58" y="273" fill="#7c8f90" font-size="18" font-family="Arial, 'Noto Sans JP', sans-serif">仮バナー · Official image pending</text>
+</svg>

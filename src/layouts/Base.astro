@@ -1,6 +1,15 @@
 ---
 import '../styles/global.css';
 import '../styles/refinements.css';
+import '../styles/typography.css';
+import '../styles/layout-v0.5.css';
+import '../styles/layout-v0.6.css';
+import '../styles/layout-v0.7.css';
+import '../styles/hero-video-v1.9.css';
+import '../styles/hero-refine-v2.0.css';
+import '../styles/layout-v0.8.css';
+import '../styles/lab-culture-v2.2.css';
+import '../styles/layout-adjustments-v2.3.css';
 import { common, navTitles, pages, localUrl, type Locale, type PageName } from '../data/site';
 interface Props {lang:Locale; page:PageName; title?:string; description?:string}
 const {lang,page,title,description} = Astro.props;
@@ -26,32 +35,59 @@ const canonical=new URL(Astro.url.pathname, Astro.site ?? Astro.url).toString();
     <link rel="alternate" hreflang="en" href={new URL(localUrl(base,'en',page), Astro.site ?? Astro.url).toString()} />
     <link rel="alternate" hreflang="ja" href={new URL(localUrl(base,'ja',page), Astro.site ?? Astro.url).toString()} />
     <title>{pageTitle}</title>
+    <style>
+    /* Banner title position adjustment for all pages */
+
+    /* Desktop and tablet */
+    .site-banner-content-v07 {
+      translate: 0 -32px;
+    }
+
+    /* Smartphone */
+    @media (max-width: 720px) {
+      .site-banner-content-v07 {
+        translate: 0 -40px;
+      }
+    }
+  </style>
   </head>
   <body>
     <a class="skip" href="#main">{lang==='ja'?'本文へスキップ':'Skip to content'}</a>
     <header class="site-header">
-      <div class="header-inner container">
-        <a class="brand" href={localUrl(base,lang)} aria-label={lang==='ja'?'渋川研究室トップページ':'Shibukawa Lab home'}>
-          <span class="brand-main">{lang==='ja'?'光波エンジニアリングユニット':'Wavefront Engineering Unit'}</span>
-          <span class="brand-meta">{lang==='ja'?'渋川研究室 ／ 徳島大学':'Shibukawa Lab / Tokushima University'}</span>
-        </a>
-        <nav class="main-nav" aria-label={lang==='ja'?'メインメニュー':'Main navigation'}>
+      <div class="site-banner-v07 site-banner-home-v20">
+        <img class="site-banner-image-v07" src={`${base.endsWith('/')?base:base+'/'}visuals/wavefront-focus.png`} alt="" />
+        {page==='home' && (
+        <video class="site-banner-video-v19" autoplay muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1">
+            <source src={`${base.endsWith('/')?base:base+'/'}visuals/wavefront-focus.mp4`} type="video/mp4" />
+          </video>
+        )}
+        <span class="site-banner-shade-v07" aria-hidden="true"></span>
+        <div class="site-banner-content-v07 container">          {page==='home' ?
+            <h1 class="site-banner-unit-v07">{lang==='ja'?'光波エンジニアリングユニット':'Wavefront Engineering Unit'}</h1>
+            : <span class="site-banner-unit-v07">{lang==='ja'?'光波エンジニアリングユニット':'Wavefront Engineering Unit'}</span>}
+          <span class="site-banner-lab-v07">{lang==='ja'?'渋川研究室':'Shibukawa Lab'}</span>
+        </div>
+      </div>
+      <div class="site-nav-shell-v07">
+        <div class="site-nav-inner-v07 container">
+          <nav class="main-nav" aria-label={lang==='ja'?'メインメニュー':'Main navigation'}>
+            {pages.map(item=><a href={localUrl(base,lang,item)} aria-current={page===item?'page':undefined}>{navTitles[lang][item]}</a>)}
+          </nav>
+          <div class="lang-nav" aria-label={t.language}>
+            <a href={localUrl(base,'en',page)} class:list={{active:lang==='en'}} lang="en" aria-current={lang==='en'?'true':undefined}>EN</a><span class="sep">/</span><a href={localUrl(base,'ja',page)} class:list={{active:lang==='ja'}} lang="ja" aria-current={lang==='ja'?'true':undefined}>JP</a>
+          </div>
+          <button class="mobile-toggle" aria-label={lang==='ja'?'メニューを開く':'Open menu'} aria-expanded="false" aria-controls="mobile-navigation" data-menu-button>☰</button>
+        </div>
+        <nav class="mobile-panel" id="mobile-navigation" aria-label={lang==='ja'?'モバイルメニュー':'Mobile menu'} hidden>
           {pages.map(item=><a href={localUrl(base,lang,item)} aria-current={page===item?'page':undefined}>{navTitles[lang][item]}</a>)}
         </nav>
-        <div class="lang-nav" aria-label={t.language}>
-          <a href={localUrl(base,'en',page)} class:list={{active:lang==='en'}} lang="en" aria-current={lang==='en'?'true':undefined}>EN</a><span class="sep">/</span><a href={localUrl(base,'ja',page)} class:list={{active:lang==='ja'}} lang="ja" aria-current={lang==='ja'?'true':undefined}>JP</a>
-        </div>
-        <button class="mobile-toggle" aria-label={lang==='ja'?'メニューを開く':'Open menu'} aria-expanded="false" aria-controls="mobile-navigation" data-menu-button>☰</button>
       </div>
-      <nav class="mobile-panel" id="mobile-navigation" aria-label={lang==='ja'?'モバイルメニュー':'Mobile menu'} hidden>
-        {pages.map(item=><a href={localUrl(base,lang,item)} aria-current={page===item?'page':undefined}>{navTitles[lang][item]}</a>)}
-      </nav>
     </header>
     <main id="main"><slot/></main>
     <footer class="site-footer">
       <div class="container">
         <div class="footer-grid">
-          <div><div class="footer-name">{lang==='ja'?'光波エンジニアリングユニット':'Wavefront Engineering Unit'}</div><p class="footer-lab">{lang==='ja'?'渋川研究室':'Shibukawa Lab'}</p><p class="footer-affiliation">{lang==='ja'?<>フォトニクス健康フロンティア研究院<br/>徳島大学</>:<>Institute of Photonics and Human Health Frontier<br/>Tokushima University</>}</p></div>
+          <div><div class="footer-name">{lang==='ja'?'光波エンジニアリングユニット':'Wavefront Engineering Unit'}</div><p class="footer-lab">{lang==='ja'?'渋川研究室':'Shibukawa Lab'}</p></div>
           <nav class="footer-nav" aria-label={lang==='ja'?'フッターメニュー':'Footer navigation'}>
             {pages.filter(p=>p!=='home').map(item=><a href={localUrl(base,lang,item)}>{navTitles[lang][item]}</a>)}
           </nav>

@@ -4,3 +4,13 @@ dist/
 .DS_Store
 .env
 .env.*
+.site-update-backups-v0.5/
+.site-update-backups-v0.6/
+.site-update-backups-v0.7/
+.site-update-backups-v0.8/
+.site-update-backups-v1.8/
+.site-update-backups-v1.9/
+.site-update-backups-v2.0/
+.site-update-backups-v2.1/
+.site-update-backups-culture-v2.2/
+.site-update-backups-v2.3/

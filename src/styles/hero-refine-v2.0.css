@@ -1,0 +1,74 @@
+/* Shibukawa Lab v2.0 — home-video contrast / text spacing / selection.
+   Edit only this stylesheet for future fine tuning.
+   Affects the HOME video hero, not static banners on other pages. */
+
+/* The previous dark shade (.94 opacity at the left edge) hid the original MP4 colors.
+   Keep a modest dark gradient behind text, but reveal almost all of the image at right. */
+.site-banner-home-v20 .site-banner-shade-v07 {
+  background: linear-gradient(90deg,
+    rgba(5, 17, 25, .48) 0%,
+    rgba(5, 17, 25, .20) 38%,
+    rgba(5, 17, 25, .05) 64%,
+    rgba(5, 17, 25, 0) 100%);
+  pointer-events: none;
+}
+
+/* Separate the left-aligned title from the bright focusing region.
+   Leave the movie frame and object-fit unchanged: no video stretching. */
+.site-banner-home-v20 .site-banner-content-v07 {
+  position: relative;
+  z-index: 1;
+  padding-right: clamp(120px, 34vw, 460px);
+  user-select: text;
+  -webkit-user-select: text;
+  pointer-events: auto;
+}
+.site-banner-home-v20 .site-banner-unit-v07 {
+  max-width: 575px;
+  font-size: clamp(31px, 2.5vw, 38px);
+  text-shadow: 0 2px 9px rgba(2, 10, 16, .72);
+}
+.site-banner-home-v20 .site-banner-lab-v07,
+.site-banner-home-v20 .site-banner-mission-v07 {
+  text-shadow: 0 2px 8px rgba(2, 10, 16, .72);
+}
+.site-banner-v07 .site-banner-unit-v07,
+.site-banner-v07 .site-banner-lab-v07,
+.site-banner-v07 .site-banner-mission-v07 {
+  user-select: text;
+  -webkit-user-select: text;
+  cursor: text;
+}
+.site-banner-v07 { cursor: default; }
+
+/* Give text enough width at tablet/mobile sizes; prevent excessive wrapping. */
+@media (max-width: 850px) {
+  .site-banner-home-v20 .site-banner-content-v07 {
+    padding-right: clamp(25px, 15vw, 110px);
+  }
+  .site-banner-home-v20 .site-banner-unit-v07 {
+    max-width: 100%;
+    font-size: clamp(25px, 4.5vw, 36px);
+  }
+}
+@media (max-width: 620px) {
+  .site-banner-home-v20 .site-banner-shade-v07 {
+    background: linear-gradient(90deg,
+      rgba(5, 17, 25, .57), rgba(5, 17, 25, .22) 85%);
+  }
+  .site-banner-home-v20 .site-banner-content-v07 {
+    padding-right: 14px;
+  }
+  .site-banner-home-v20 .site-banner-unit-v07 {
+    font-size: clamp(25px, 5.8vw, 35px);
+  }
+}
+
+/* Home: move title upward on smartphones */
+@media (max-width: 720px) {
+  .home-headline,
+  .home-lab-name {
+    position: relative;
+    top: -24px;
+  }
+}

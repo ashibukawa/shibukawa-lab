@@ -1,0 +1,174 @@
+/* v0.8 — One-line News presentation; compact Research Grants gallery. */
+.news-row-v08 { grid-template-columns: 132px 115px minmax(0,1fr); align-items:baseline; }
+.news-single-v08 { margin: 0; font-size: 16px; line-height: 1.8; font-weight: 500; color: var(--ink); overflow-wrap: anywhere; }
+.news-row-v08 .news-date { font-size: 14px; }
+.news-row-v08 .news-category { font-size: 13px; letter-spacing: .035em; }
+.invited-prefix-v08 { color: #176d77; font-weight: 700; }
+.home-grants-v08 { padding-top: 54px; padding-bottom: 30px !important; }
+.home-grants-v08 .section-head { margin-bottom: 19px; }
+.grants-grid-v08 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 20px; }
+.grant-card-v08 { min-width: 0; margin: 0; background: #fff; border: 1px solid var(--line); }
+.grant-card-v08 img { display: block; width: 100%; aspect-ratio: 2.8; object-fit: contain; padding: 12px; }
+.grant-card-v08 figcaption { border-top: 1px solid var(--line); padding: 9px 13px 12px; color: #445962; font-size: 15px; line-height: 1.5; }
+.home-grants-v08 + .join-band { margin-top: 54px; }
+@media (max-width: 800px) {
+  .news-row-v08 { grid-template-columns: 108px minmax(0,1fr); gap: 6px 15px; }
+  .news-row-v08 .news-category { grid-column: 2; grid-row: 1; }
+  .news-row-v08 .news-single-v08 { grid-column: 1 / -1; grid-row: 2; }
+  .home-grants-v08 { padding-top: 40px; }
+}
+@media (max-width: 450px) {
+  .news-row-v08 { grid-template-columns: auto minmax(0,1fr); }
+  .news-row-v08 .news-single-v08 { font-size: 16px; }
+  .grant-card-v08 img { padding: 9px; }
+}
+
+/* BEGIN v1.3 Home faculty portraits */
+.people-strip.people-strip-v12 {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)) minmax(140px,.7fr);
+  gap:clamp(16px,2.2vw,30px); align-items:center; padding-top:22px;
+}
+.people-strip.people-strip-v12 > div:first-child { grid-column:auto; }
+.people-strip-v12 .home-faculty-v12 { display:flex; align-items:center; gap:16px; min-width:0; }
+.people-strip-v12 .home-faculty-photo-v12 {
+  display:block; width:96px; height:120px; flex:0 0 96px;
+  object-fit:cover; object-position:center 25%; border-radius:4px;
+  background:#e8ebea;
+}
+.people-strip-v12 .home-faculty-text-v12 { min-width:0; }
+.people-strip-v12 .home-faculty-text-v12 h3,
+.people-strip-v12 .home-students-v12 h3 { font-size:clamp(18px,1.6vw,22px);line-height:1.4;margin:0 0 5px; }
+.people-strip-v12 .home-faculty-text-v12 p,
+.people-strip-v12 .home-students-v12 p { font-size:16px;line-height:1.5;margin:0; }
+@media(max-width:1000px){
+  .people-strip.people-strip-v12 { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .people-strip-v12 .home-students-v12 { grid-column:1/-1; }
+}
+@media(max-width:680px){
+  .people-strip.people-strip-v12 { grid-template-columns:1fr;gap:16px; }
+  .people-strip.people-strip-v12 > div:first-child,
+  .people-strip-v12 .home-students-v12 { grid-column:auto; }
+  .people-strip-v12 .home-faculty-photo-v12 {width:82px;height:103px;flex-basis:82px;}
+}
+/* END v1.3 Home faculty portraits */
+
+
+/* v1.5: four authentic grant marks; original proportions, no stretching. */
+.grants-grid-v08 { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.grant-card-v08 { display: flex; align-items: center; justify-content: center; min-height: 138px; padding: 11px 12px; background: #fff; }
+.grant-card-v08 img { width: 100%; max-width: 100%; height: 118px; aspect-ratio: auto; object-fit: contain; padding: 0; }
+.grant-card-v08:has(img[src*="souhatsu"]) img { height: 128px; }
+/* v1.5: compact affiliation logo and institution details side by side. */
+.affiliation-line-v15 .affiliation-content-v15 { display: grid; grid-template-columns: minmax(100px, 155px) minmax(0,1fr); align-items: center; gap: 16px; min-width: 0; }
+.affiliation-line-v15 .affiliation-copy-v15 { min-width: 0; }
+.affiliation-line-v15 .affiliation-copy-v15 p { margin: 0 0 3px; }
+.affiliation-logo-v15 { display: flex; align-items: center; justify-content: center; min-height: 64px; padding: 7px; border: 1px solid #e7ecea; background: #fff; text-decoration: none; }
+.affiliation-logo-v15 img { display: block; width: 100%; max-width: 145px; height: 59px; object-fit: contain; }
+@media (max-width: 950px) {
+ .grants-grid-v08 { grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+@media (max-width: 580px) {
+ .affiliation-line-v15 .affiliation-content-v15 { grid-template-columns: minmax(90px,112px) minmax(0,1fr); gap: 10px; }
+ .affiliation-line-v15 .affiliation-copy-v15 p { font-size: 15px; }
+ .affiliation-logo-v15 img { height: 48px; }
+}
+@media (max-width: 400px) {
+ .grants-grid-v08 { gap: 9px; }
+ .grant-card-v08 { min-height: 107px; padding: 8px; }
+ .grant-card-v08 img, .grant-card-v08:has(img[src*="souhatsu"]) img { height: 95px; }
+}
+
+/* v1.6: borderless logo gallery + non-overlapping affiliations */
+/* No white cards or frames. Multiply visually blends white *inside* JPEG/WebP
+   logos with the off-white site background without changing original files. */
+.grants-grid-v08 .grant-card-v08 {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  padding: 6px 4px;
+  min-height: 124px;
+}
+.grants-grid-v08 .grant-card-v08 img {
+  background: transparent;
+  mix-blend-mode: multiply;
+}
+/* Keep the Primary / Concurrent label in its own compact line, above each
+   logo and institution name. This prevents English 'Concurrent' overlapping
+   its logo at any browser width. */
+.affiliation-line-v06.affiliation-line-v15 {
+  display: block;
+  margin: 11px 0 15px;
+}
+.affiliation-line-v15 .affiliation-key-v06 {
+  display: block;
+  margin-bottom: 5px;
+  padding: 0;
+  white-space: normal;
+  line-height: 1.5;
+}
+.affiliation-line-v15 .affiliation-content-v15 {
+  display: grid;
+  grid-template-columns: minmax(96px, 136px) minmax(0, 1fr);
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+}
+.affiliation-line-v15 .affiliation-logo-v15 {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+}
+.affiliation-line-v15 .affiliation-logo-v15 img {
+  max-width: 136px;
+  max-height: 68px;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+.affiliation-line-v15 .affiliation-copy-v15 {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 580px) {
+  .affiliation-line-v15 .affiliation-content-v15 {
+    grid-template-columns: minmax(85px, 110px) minmax(0, 1fr);
+    gap: 12px;
+  }
+  .affiliation-line-v15 .affiliation-logo-v15 img { max-width: 110px; }
+  .grants-grid-v08 .grant-card-v08 { padding: 3px; }
+}
+
+/* v1.7: readable, always-visible faculty profile links */
+.people-interior .faculty-links-v17 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 17px;
+  align-items: center;
+  margin-top: 11px;
+  min-width: 0;
+}
+.people-interior .faculty-links-v17 a {
+  display: inline-flex;
+  color: #176b77;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.55;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+.people-interior .faculty-links-v17 a:hover,
+.people-interior .faculty-links-v17 a:focus-visible { color: #104d58; }
+/* preserve IPHF logo's real colors; the asset itself is transparent */
+.affiliation-logo-v15 img[src*="iphf-v17.webp"] { mix-blend-mode: normal; }
+
+/* v1.8: low-key source links on News archive entries (Home stays unlinked). */
+.news-source-v18 { display: inline; white-space: nowrap; margin-inline-start: .35em; color: #247b83; font-weight: 650; text-decoration: none; }
+.news-source-v18:hover, .news-source-v18:focus-visible { text-decoration: underline; }

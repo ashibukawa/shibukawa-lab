@@ -1,0 +1,144 @@
+/* Shibukawa Lab — typography refinement v0.4
+   Imported after refinements.css. Text remains legible at desktop and mobile sizes.
+   Content and data (including recently edited student names) are unchanged. */
+
+/* One consistent reading scale. */
+body {
+  font-size: 17px;
+  line-height: 1.8;
+}
+body:lang(ja) { line-height: 1.85; }
+
+/* Header: give both the institute/unit and lab name adequate prominence. */
+.site-header .header-inner {
+  min-height: 96px;
+  height: auto;
+  gap: clamp(13px, 1.7vw, 24px);
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+.brand { min-width: 0; max-width: 390px; }
+.brand-main {
+  font-size: clamp(18px, 1.65vw, 21px);
+  line-height: 1.35;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.brand-meta {
+  font-size: 15px;
+  line-height: 1.45;
+  letter-spacing: 0;
+  color: #4c5954;
+}
+.main-nav { gap: clamp(12px, 1.2vw, 20px); }
+.main-nav a {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.lang-nav { font-size: 15px; gap: 9px; padding-left: 12px; }
+
+/* Editorial hierarchy: smaller extremes, fewer tiny labels. */
+.home-headline { font-size: clamp(36px, 4.25vw, 56px); line-height: 1.17; }
+body:lang(ja) .home-headline { font-size: clamp(34px, 3.9vw, 52px); }
+.home-lab-name { font-size: clamp(23px, 2.2vw, 30px); }
+.page-title { font-size: clamp(34px, 4vw, 49px); line-height: 1.23; }
+.section-title { font-size: clamp(29px, 3vw, 40px); }
+.research-long-info h2 { font-size: clamp(27px, 2.9vw, 38px); }
+.editorial-block h2 { font-size: clamp(27px, 2.9vw, 38px); }
+.archive-section h2 { font-size: clamp(26px, 2.8vw, 36px); }
+.page-lead { font-size: 18px; }
+.home-summary, .research-summary, .research-long-info p, .editorial-block p,
+.culture-row p, .op-item p, .news-desc, .archive-entry p, .contact-block p {
+  font-size: 16px;
+}
+
+/* Labels, dates, captions and interactive text should be readable. */
+.eyebrow, .label, .research-meta, .research-long-info .index,
+.person-label, .news-category, .home-concept-label,
+.home-intro-edition, .news-date, .pub-index, .hero-caption,
+.archive-count, .archive-nav a, .archive-entry a,
+.op-number, .culture-row .number, .contact-block h2,
+.footer-bottom, .data-note, .student-note {
+  font-size: 14px;
+  letter-spacing: .025em;
+}
+.text-link, .pub-link, .pub-meta, .footer-nav a, .footer-affiliation,
+.contact-block .small, .map-caption { font-size: 15px; }
+
+/* Names and academic positions on the People page. */
+.team-section h2 { font-size: 18px; letter-spacing: .02em; }
+.team-card h3 { font-size: clamp(21px, 2vw, 25px); }
+.team-card p {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.6;
+  color: #4d6058;
+}
+.people-strip h3 { font-size: 23px; }
+.people-strip p { font-size: 16px; }
+.person-label { font-weight: 650; }
+
+/* Support common article/announcement elements. */
+.news-title, .pub-title { font-size: 18px; }
+.archive-entry h3 { font-size: 17px; }
+.culture-row h3, .op-item h3 { font-size: 21px; }
+
+/* Keep navigation legible instead of shrinking it at medium widths. */
+@media (max-width: 1120px) {
+  .main-nav { display: none; }
+  .mobile-toggle {
+    display: block;
+    border: 1px solid var(--line);
+    background: transparent;
+    padding: 8px 11px;
+    font-size: 19px;
+    line-height: 1.2;
+  }
+  .mobile-panel:not([hidden]) {
+    display: block;
+    border-top: 1px solid var(--line);
+    padding: 14px var(--side) 22px;
+    background: var(--paper);
+  }
+  .mobile-panel[hidden] { display: none !important; }
+  .mobile-panel a { display: block; font-size: 16px; padding: 10px 0; }
+  .lang-nav { margin-left: auto; }
+}
+
+@media (max-width: 720px) {
+  .site-header .header-inner {
+    min-height: 88px;
+    height: auto;
+    gap: 12px;
+    padding: 10px 0;
+  }
+  .brand { flex: 1; max-width: none; }
+  .brand-main { font-size: 17px; line-height: 1.3; }
+  .brand-meta { font-size: 14px; }
+  .lang-nav { padding-left: 9px; font-size: 14px; gap: 5px; }
+  .home-headline { font-size: clamp(34px, 7.6vw, 44px); }
+  body:lang(ja) .home-headline { font-size: clamp(31px, 7.2vw, 42px); }
+  .page-title { font-size: clamp(32px, 7.6vw, 42px); }
+  .section-title { font-size: 32px; }
+  .news-title { font-size: 17px; }
+  .team-card p { font-size: 16px; }
+  .person-label { font-size: 14px; }
+  .research-long-info h2 { font-size: 29px; }
+}
+
+@media (max-width: 430px) {
+  .site-header .header-inner { gap: 8px; }
+  .brand-main { font-size: 16px; }
+  .brand-meta { font-size: 14px; }
+  .lang-nav { font-size: 14px; padding-left: 6px; }
+  .mobile-toggle { padding: 7px 9px; }
+}
+
+/* Home hero title position adjustment (mobile only) */
+@media (max-width: 720px) {
+  .home-headline,
+  .home-lab-name {
+    transform: translateY(-32px) !important;
+  }
+}
